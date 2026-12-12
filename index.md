@@ -76,7 +76,7 @@ Changes to governance documentation follow established processes that balance ac
 
 ## Getting Help and Staying Connected
 
-The best way to find help, ask questions, or get involved with SuperBenefit is to [join our Discord](https://discord.com/invite/d2EeszTvVm). Our community spaces provide opportunities to engage with ongoing discussions, participate in governance processes, and connect with other contributors.
+The best way to find help, ask questions, or get involved with SuperBenefit is to [join our Discord](https://discord.gg/DMezXT7UAt). Our community spaces provide opportunities to engage with ongoing discussions, participate in governance processes, and connect with other contributors.
 
 For specific questions about governance procedures, repository contributions, or participation pathways, consult the relevant readme files linked throughout this documentation, then engage through established governance spaces where community members and contributors can provide guidance and support.
 

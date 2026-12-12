@@ -24,7 +24,7 @@ SuperBenefit welcomes participation from community members at different levels o
 - Active contributors will find detailed guidance in the [policies](/policies/readme.md) section, organized by domain to support efficient navigation. Understanding the governance frameworks within your areas of contribution enables more effective coordination with other community members while preserving the autonomy necessary for innovative work.
 - Network neighbors can use this knowledge to inspire and inform their own governance evolution. Everything in this repository is free to use, share, modify and distribute as needed. You can use our [DAO state template](https://github.com/superbenefit/state-template) to replicate this repository structure for your own community, network or organizing framework.
 
-The best way to find help or get involved is to [join our Discord](https://discord.com/invite/d2EeszTvVm).
+The best way to find help or get involved is to [join our Discord](https://discord.gg/DMezXT7UAt).
 
 ## Contributing to Governance Evolution
 
