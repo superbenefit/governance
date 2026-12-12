@@ -32,7 +32,7 @@ SuperBenefit's governance evolves through the active participation of community 
 
 Those interested in participating in governance development can engage through our established proposal processes, which create pathways for community members to suggest improvements to coordination mechanisms while ensuring changes reflect collective wisdom rather than individual preferences. The proposal archive provides valuable context for understanding how similar challenges have been addressed previously, supporting more informed governance development.
 
-[Contribution Guidelines](/contributing.md)
+[Contribution Guidelines](CONTRIBUTING.md)
 
 ## Finding Your Way
 

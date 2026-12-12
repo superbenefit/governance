@@ -28,7 +28,7 @@ graph LR
     
     B -->|Located In| G[agreements/community/]
     D -->|Located In| H[agreements/dao/]
-    F -->|Located In| I[constitution.md]
+    F -->|Located In| I[agreements/dao/operating-agreement.md]
     
     style A fill:#e1f5fe
     style C fill:#f3e5f5
@@ -39,7 +39,7 @@ graph LR
 
 **Operational agreements** in the `/dao` subdirectory require proposals from SuperBenefit DAO contributors through operational governance processes. These define structures, roles, and coordination mechanisms for organizational function.
 
-**Constitutional elements** that affect relationships between membership classes or fundamental organizational structure require approval from both governance bodies. These are documented in the root-level `constitution.md` rather than subdirectories.
+**Constitutional elements** that affect relationships between membership classes or fundamental organizational structure require approval from both governance bodies. These are documented in the [Operating Agreement](dao/operating-agreement.md) and the relevant agreements, as [GOVERNANCE.md](../GOVERNANCE.md) describes.
 
 ## Creating New Agreements
 
@@ -134,7 +134,7 @@ Key requirements for modification proposals:
 
 ### Pull Request Integration
 
-As outlined in [governance.md](../governance.md), agreement modifications are submitted as pull requests containing both the proposal and the specific changes. This creates clear connections between collective decisions and their implementation.
+As outlined in [GOVERNANCE.md](../GOVERNANCE.md), agreement modifications are submitted as pull requests containing both the proposal and the specific changes. This creates clear connections between collective decisions and their implementation.
 
 The pull request should:
 - Link to the governance proposal
