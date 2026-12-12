@@ -17,6 +17,16 @@ SuperBenefit adopts the DAOIP-4 proposal categories as content standards that an
 
 Any governance body may use any proposal type based on the content being proposed, not the body making the proposal. These categories provide common language for cross-body coordination rather than restricting which bodies can propose what changes.
 
+### Proposal Templates
+
+Proposers should start from the template for their proposal's category:
+
+- [Treasury proposal template](../../proposals/templates/treasury.md)
+- [Protocol proposal template](../../proposals/templates/protocol.md)
+- [Metagovernance proposal template](../../proposals/templates/metagovernance.md)
+
+Each template opens with a line declaring the proposal's DAOIP-4 type, set to the category's most common type, with the category's other types listed beneath it. Proposers keep that line in the proposal's description, changing the type if another one fits better, so that every proposal written from a template records its type. The sections that follow are drawn from DAOIP-4's templates for that category.
+
 ## Proposal Lifecycle
 
 SuperBenefit follows the anticapture framework's four phases, creating accountability while enabling responsive decision-making:

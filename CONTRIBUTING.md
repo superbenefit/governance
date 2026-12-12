@@ -17,7 +17,7 @@ Both governance domains operate with appropriate autonomy while maintaining coor
 
 ## Contribution Authority and Processes
 
-Repository contributions follow the governance authority structure outlined in our [governance.md](governance.md) document. All significant changes to agreements, policies, and governance structures must trace to legitimate governance decisions made through appropriate processes.
+Repository contributions follow the governance authority structure outlined in our [GOVERNANCE.md](GOVERNANCE.md) document. All significant changes to agreements, policies, and governance structures must trace to legitimate governance decisions made through appropriate processes.
 
 ### Agreement Modifications
 
@@ -98,11 +98,11 @@ When new agreements are approved, implementation may require updates to multiple
 
 ### Cross-Domain Coordination
 
-Some contributions affect multiple governance domains or require coordination between community and operational governance. These contributions require special attention to authority boundaries and may need approval from multiple governance bodies. For cross-domain workflow guidance, see [governance.md](governance.md) and relevant domain-specific readme files.
+Some contributions affect multiple governance domains or require coordination between community and operational governance. These contributions require special attention to authority boundaries and may need approval from multiple governance bodies. For cross-domain workflow guidance, see [GOVERNANCE.md](GOVERNANCE.md) and relevant domain-specific readme files.
 
 ## Getting Started
 
-New contributors should begin by reviewing [governance.md](governance.md) to understand SuperBenefit's governance structure and repository maintenance principles. Then explore the specific readme files in areas where you plan to contribute:
+New contributors should begin by reviewing [GOVERNANCE.md](GOVERNANCE.md) to understand SuperBenefit's governance structure and repository maintenance principles. Then explore the specific readme files in areas where you plan to contribute:
 
 - **Community Agreement modifications**: [agreements/community/readme.md](agreements/community/readme.md)
 - **Operational Agreement modifications**: [agreements/dao/readme.md](agreements/dao/readme.md)  

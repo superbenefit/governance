@@ -1,0 +1,29 @@
+name: Check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  front-matter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # governance-site publishes index.md, agreements/, policies/,
+      # proposals/templates/ (readme files excluded), CODE_OF_CONDUCT.md and
+      # CONTRIBUTING.md, and Starlight requires a title in each file.
+      - name: Every published file has front matter with a title
+        run: |
+          status=0
+          while IFS= read -r -d '' file; do
+            if [ "$(head -n 1 "$file")" != "---" ]; then
+              echo "::error file=$file::No front matter block"
+              status=1
+            elif ! awk 'NR == 1 { next } /^---$/ { exit } /^title:/ { found = 1 } END { exit !found }' "$file"; then
+              echo "::error file=$file::Front matter has no title"
+              status=1
+            fi
+          done < <(find index.md CODE_OF_CONDUCT.md CONTRIBUTING.md agreements policies proposals/templates -name '*.md' ! -iname 'readme.md' -print0)
+          exit $status
