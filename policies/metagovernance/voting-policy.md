@@ -1,34 +1,46 @@
 ---
 title: Voting Policy
-description: Basic voting mechanisms for SuperBenefit DAO member decision-making
+description: How SuperBenefit's governance bodies vote, and how delegated $SPRB votes work
 ---
 
-This policy establishes basic voting mechanisms for shared metagovernance decisions within SuperBenefit. These mechanisms apply when governance bodies coordinate on matters affecting shared resources, though individual governance bodies may adopt or adapt these rules for their own internal use.
+This policy describes how SuperBenefit's governance bodies vote. Each body's rules are set in its smart contracts on the SuperBenefit DAO (`sb.dao.eth`, Aragon OSx on Ethereum mainnet), and this policy records them. If this policy and the contracts differ, the contracts decide what happens on-chain, and this policy should be updated to match.
 
-## Voting Weight
+## Governance Bodies
 
-Voting power is determined by $SPRB token holdings. Each participant's voting weight equals the number of $SPRB tokens they hold at the time of proposal submission. This token-weighted system aligns voting influence with participation in the SuperBenefit ecosystem while maintaining the non-economic, governance-focused nature of participation rights.
+| Body | How it decides |
+| --- | --- |
+| Admin | Each admin can execute an action alone. |
+| General Circle | Multisig: 3 of its 6 members must approve. |
+| Operational Governance | Multisig: 2 of its 2 members must approve. |
+| Community Governance | A vote of delegated $SPRB, described below. |
 
-The $SPRB token represents reputation and governance rights within SuperBenefit, not ownership or economic interest. Token distribution mechanisms and eligibility requirements are established in the Contributor Eligibility Policy.
+## Voting Power
+
+In Community Governance, voting power is the number of $SPRB votes delegated to an address, not the number of tokens it holds. A member's voting power on a proposal is fixed at the proposal's snapshot, taken when the proposal is created. Tokens bought, sold or delegated after that point don't change the votes on that proposal.
+
+The $SPRB token represents reputation and governance rights within SuperBenefit, not ownership or economic interest. Token distribution and eligibility are set out in the Contributor Eligibility Policy.
 
 ## Delegation
 
-Participants may delegate their voting power to other addresses, enabling expertise and trust to guide collective decision-making. Delegation remains revocable, allowing participants to reclaim their voting power at any time before a vote concludes. Delegated votes are calculated and displayed transparently to maintain accountability in the decision-making process.
+$SPRB counts toward a vote only once it is delegated. Holders delegate to themselves to vote directly, or to another address they trust to vote for them. Delegation can be changed at any time, and a change applies to proposals created after it. Delegated votes are public on-chain.
 
-## Quorum
+## Community Governance Rules
 
-Proposals require participation from at least 20% of total voting power to be valid. This baseline ensures sufficient participation for legitimacy while recognizing that different governance bodies may establish higher quorum requirements for decisions within their jurisdiction.
+- **Creating a proposal:** the proposer needs at least 10,000 $SPRB of voting power.
+- **Voting period:** at least 14 days.
+- **Support:** a proposal passes only if more than 50% of the yes and no votes are yes.
+- **Participation:** votes cast, including abstentions, must reach at least 10% of the $SPRB supply at the proposal's snapshot.
+- **Changing a vote:** voters can change their vote while the proposal is open. Because of this, a proposal can't be executed early and is decided when the voting period ends.
+- **Execution:** anyone can execute a proposal that passed.
 
-## Voting Timeline
-
-The standard voting period is seven days. Individual governance bodies may establish different timelines for decisions within their authority, particularly for time-sensitive operational matters.
+At present, Community Governance proposals can only change the DAO's metadata.
 
 ## Governance Body Autonomy
 
-Each governance body within SuperBenefit maintains its own governance processes encoded in smart contracts. This policy establishes baseline standards for shared metagovernance decisions while preserving each body's autonomy to determine specific voting rules, platforms, and procedures for their internal governance.
+Each governance body maintains its own governance processes encoded in smart contracts, and may change its own rules through those processes. When it does, this policy is updated to match.
 
 When decisions affect shared resources such as the ENS token, Top Hat administration, or community treasury, the relevant governance bodies coordinate to ensure appropriate stakeholder participation while respecting each body's established processes.
 
 ## Transparency
 
-All proposals, voting records, and outcomes are maintained in the public Proposal Archive within the DAO State. This transparency enables accountability and helps participants learn from past decisions. Each governance body determines its own voting platform while ensuring that decision records are preserved for institutional memory.
+Every proposal, vote and outcome is recorded on-chain. SuperBenefit publishes them, together with its earlier Snapshot proposals, through its Governance API and governance site, so that decisions stay open to review and past decisions can inform future ones.

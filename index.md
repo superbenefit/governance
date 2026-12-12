@@ -70,13 +70,13 @@ Each section includes both user-friendly index pages and detailed readme files w
 
 SuperBenefit's governance evolves through active participation from community members and DAO contributors. Our governance framework creates multiple pathways for participation, recognizing that different contributors have varying levels of capacity and interest in formal governance processes.
 
-For those interested in contributing to governance documentation or participating in governance development, start with our [contribution guidelines](contributing.md) which explain our governance authority structure and direct you to specific workflows for different types of contributions.
+For those interested in contributing to governance documentation or participating in governance development, start with our [contribution guidelines](CONTRIBUTING.md) which explain our governance authority structure and direct you to specific workflows for different types of contributions.
 
-Changes to governance documentation follow established processes that balance accessibility with accountability. Our [governance framework](governance.md) explains how repository maintenance integrates with our multi-stakeholder governance structure, ensuring that all changes reflect legitimate collective decisions rather than individual preferences.
+Changes to governance documentation follow established processes that balance accessibility with accountability. Our [governance framework](GOVERNANCE.md) explains how repository maintenance integrates with our multi-stakeholder governance structure, ensuring that all changes reflect legitimate collective decisions rather than individual preferences.
 
 ## Getting Help and Staying Connected
 
-The best way to find help, ask questions, or get involved with SuperBenefit is to [join our Discord](https://discord.com/invite/d2EeszTvVm). Our community spaces provide opportunities to engage with ongoing discussions, participate in governance processes, and connect with other contributors.
+The best way to find help, ask questions, or get involved with SuperBenefit is to [join our Discord](https://discord.gg/DMezXT7UAt). Our community spaces provide opportunities to engage with ongoing discussions, participate in governance processes, and connect with other contributors.
 
 For specific questions about governance procedures, repository contributions, or participation pathways, consult the relevant readme files linked throughout this documentation, then engage through established governance spaces where community members and contributors can provide guidance and support.
 

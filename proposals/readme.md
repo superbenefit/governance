@@ -162,7 +162,7 @@ flowchart TD
 3. **Create appropriate documents**:
    - Agreements → `/agreements/[domain]/`
    - Policies → `/policies/[domain]/`
-   - Constitutional elements → `/constitution.md`
+   - Constitutional elements → the Operating Agreement, `/agreements/dao/operating-agreement.md`
 
 4. **Establish traceability**:
    - Link new documents to source proposal

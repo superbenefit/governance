@@ -11,8 +11,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      # governance-site publishes index.md, agreements/ and policies/ (readme
-      # files excluded), and Starlight requires a title in each file.
+      # governance-site publishes index.md, agreements/, policies/,
+      # proposals/templates/ (readme files excluded), CODE_OF_CONDUCT.md and
+      # CONTRIBUTING.md, and Starlight requires a title in each file.
       - name: Every published file has front matter with a title
         run: |
           status=0
@@ -24,5 +25,5 @@ jobs:
               echo "::error file=$file::Front matter has no title"
               status=1
             fi
-          done < <(find index.md agreements policies -name '*.md' ! -iname 'readme.md' -print0)
+          done < <(find index.md CODE_OF_CONDUCT.md CONTRIBUTING.md agreements policies proposals/templates -name '*.md' ! -iname 'readme.md' -print0)
           exit $status

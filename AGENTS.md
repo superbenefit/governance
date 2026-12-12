@@ -16,7 +16,7 @@ This repository holds SuperBenefit's governance documents: agreements, policies 
 
 ## What the site publishes
 
-On governance-site's `feature/relaunch` branch, the content collection reads `index.md`, `agreements/**/*.md` and `policies/**/*.md`, and skips every `readme.md` and `README.md`. Files outside those paths, including `proposals/` and the root repository documents, are not published there. Starlight's docs schema requires a `title` in each published file's front matter; `description` is optional.
+On governance-site's `feature/relaunch` branch, the content collection reads `index.md`, `agreements/**/*.md`, `policies/**/*.md` and `proposals/templates/*.md`, and skips every `readme.md` and `README.md`. The site also renders `CODE_OF_CONDUCT.md` at `/code-of-conduct/` and `CONTRIBUTING.md` at `/contributing/`. Other files, including the rest of `proposals/`, are not published there. Starlight's docs schema requires a `title` in each published file's front matter; `description` is optional.
 
 ## Workflows
 

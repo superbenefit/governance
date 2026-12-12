@@ -102,7 +102,7 @@ For rejected proposals, this section might discuss alternative approaches taken 
 
 Adapt this template to fit SuperBenefit DAO's specific governance processes and documentation style. The template should serve your community's needs rather than imposing external requirements.
 
-Consider local variations such as specific voting thresholds, proposal categories, or governance phases unique to your organization. The template can be modified to accommodate these while maintaining consistency across archives.
+Consider local variations such as specific voting thresholds, proposal categories, or governance phases unique to SuperBenefit. The template can be modified to accommodate these while maintaining consistency across archives.
 
 ### Maintenance Practices
 
