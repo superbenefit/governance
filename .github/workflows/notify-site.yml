@@ -36,7 +36,7 @@ jobs:
 
       - name: Send repository dispatch event
         if: steps.check_files.outputs.has_changes == 'true'
-        uses: peter-evans/repository-dispatch@v3
+        uses: peter-evans/repository-dispatch@v4
         with:
           token: ${{ secrets.GOVERNANCE_SITE_PAT }}
           repository: superbenefit/governance-site
