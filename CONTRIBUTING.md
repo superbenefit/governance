@@ -5,6 +5,14 @@ description: Guidelines for maintaining and contributing to SuperBenefit's gover
 
 This guide outlines how to effectively maintain and contribute to SuperBenefit's governance documentation. This repository serves as the canonical source of truth for our agreements, policies, and governance history, enabling transparent coordination across our purpose-aligned network.
 
+## Discussing and Proposing Changes
+
+SuperBenefit discusses governance in GitHub issues in this repository and on [SuperBenefit's Discord](https://discord.gg/DMezXT7UAt). Draft proposals are issues here. To start one, [open a new issue](https://github.com/superbenefit/governance/issues/new/choose) and choose the form that fits: a treasury, protocol or metagovernance proposal, a policy update, or an agreement update. Each form follows the repository's own templates and policies, so the draft is ready to submit once the discussion settles.
+
+When a discussion moves forward on Discord, add what was said or decided there as a comment on the matching issue, with a link to the Discord message. The issue then holds the whole record, which helps anyone who joins the discussion later and anyone archiving the proposal.
+
+Changes to the documents themselves are made in a pull request. The pull request template asks which issue it comes from and which decision approves it. A pull request that changes an agreement or policy is merged only once that decision has been made; corrections that don't change meaning can be merged directly.
+
 ## Understanding SuperBenefit's Governance Structure
 
 SuperBenefit operates through a multi-stakeholder governance structure with distinct domains of authority and participation. Understanding this structure is essential for making appropriate contributions to the repository.
@@ -17,13 +25,13 @@ Both governance domains operate with appropriate autonomy while maintaining coor
 
 ## Contribution Authority and Processes
 
-Repository contributions follow the governance authority structure outlined in our [GOVERNANCE.md](GOVERNANCE.md) document. All significant changes to agreements, policies, and governance structures must trace to legitimate governance decisions made through appropriate processes.
+Repository contributions follow the governance authority structure described in [GOVERNANCE.md](https://github.com/superbenefit/governance/blob/main/GOVERNANCE.md), SuperBenefit's governance document. All significant changes to agreements, policies, and governance structures must trace to legitimate governance decisions made through appropriate processes.
 
 ### Agreement Modifications
 
 Community agreements are modified through community governance processes and require formal proposals submitted by community members. Operational agreements are modified through operational governance processes and require formal proposals from SuperBenefit DAO contributors. Constitutional elements affecting relationships between membership classes require broader governance processes including input from affected participant types.
 
-For detailed workflows on agreement modifications, see the respective readme files in [agreements/community/readme.md](agreements/community/readme.md) and [agreements/dao/readme.md](agreements/dao/readme.md).
+For detailed workflows on agreement modifications, see the respective readme files in [agreements/community/readme.md](https://github.com/superbenefit/governance/blob/main/agreements/community/readme.md) and [agreements/dao/readme.md](https://github.com/superbenefit/governance/blob/main/agreements/dao/readme.md).
 
 ### Policy Development and Updates
 
@@ -31,13 +39,13 @@ Policies follow the same membership-based authority structure as agreements, wit
 
 Policy changes can be implemented through decisions from delegated policy-making roles without requiring formal proposals to broader governance bodies. Cross-domain policy changes require approval from governance bodies with authority over affected domains.
 
-For specific policy development workflows, see the readme files in each policy domain: [policies/metagovernance/readme.md](policies/metagovernance/readme.md), [policies/operations/readme.md](policies/operations/readme.md), and [policies/platforms/readme.md](policies/platforms/readme.md).
+For specific policy development workflows, see the readme files in each policy domain: [policies/metagovernance/readme.md](https://github.com/superbenefit/governance/blob/main/policies/metagovernance/readme.md), [policies/operations/readme.md](https://github.com/superbenefit/governance/blob/main/policies/operations/readme.md), and [policies/platforms/readme.md](https://github.com/superbenefit/governance/blob/main/policies/platforms/readme.md).
 
 ### Proposal Integration and Archival
 
-All governance proposals are integrated with repository maintenance through pull request workflows. Proposals requiring repository content changes are submitted as pull requests containing both the proposal document and specific changes to governance documentation.
+Draft proposals are discussed as issues in this repository. Proposals that change agreements or policies also come with a pull request holding the exact changes, which is merged once the proposal is approved.
 
-For comprehensive proposal workflows including archival procedures, see [proposals/readme.md](proposals/readme.md) which contains detailed instructions for importing proposals, updating archives, and deriving policies or agreements from approved proposals.
+For comprehensive proposal workflows including archival procedures, see [proposals/readme.md](https://github.com/superbenefit/governance/blob/main/proposals/readme.md) which contains detailed instructions for importing proposals, updating archives, and deriving policies or agreements from approved proposals.
 
 ## Repository Maintenance Workflows
 
@@ -55,7 +63,7 @@ Changes to agreements, policies, and governance structures require formal approv
 
 Typographical errors, formatting improvements, and broken link repairs may be implemented without formal approval provided they do not alter content meaning. Such changes are communicated to relevant governance spaces and reviewed during regular governance activities to maintain transparency.
 
-For detailed maintenance procedures and quality assurance workflows, see [policies/metagovernance/state/readme.md](policies/metagovernance/state/readme.md).
+For detailed maintenance procedures and quality assurance workflows, see [policies/metagovernance/state/readme.md](https://github.com/superbenefit/governance/blob/main/policies/metagovernance/state/readme.md).
 
 ## Document Style and Standards
 
@@ -86,7 +94,7 @@ SuperBenefit's governance repository supports specialized workflows for common g
 
 ### Importing Approved Proposals
 
-When governance proposals are approved, they must be integrated into the repository through established archival processes. This includes documenting the complete proposal context, voting results, and implementation status. For detailed procedures, see [proposals/readme.md](proposals/readme.md).
+When governance proposals are approved, they must be integrated into the repository through established archival processes. This includes documenting the complete proposal context, voting results, and implementation status. For detailed procedures, see [proposals/readme.md](https://github.com/superbenefit/governance/blob/main/proposals/readme.md).
 
 ### Deriving Policies from Agreements
 
@@ -98,22 +106,22 @@ When new agreements are approved, implementation may require updates to multiple
 
 ### Cross-Domain Coordination
 
-Some contributions affect multiple governance domains or require coordination between community and operational governance. These contributions require special attention to authority boundaries and may need approval from multiple governance bodies. For cross-domain workflow guidance, see [GOVERNANCE.md](GOVERNANCE.md) and relevant domain-specific readme files.
+Some contributions affect multiple governance domains or require coordination between community and operational governance. These contributions require special attention to authority boundaries and may need approval from multiple governance bodies. For cross-domain workflow guidance, see [GOVERNANCE.md](https://github.com/superbenefit/governance/blob/main/GOVERNANCE.md) and relevant domain-specific readme files.
 
 ## Getting Started
 
-New contributors should begin by reviewing [GOVERNANCE.md](GOVERNANCE.md) to understand SuperBenefit's governance structure and repository maintenance principles. Then explore the specific readme files in areas where you plan to contribute:
+New contributors should begin by reviewing [GOVERNANCE.md](https://github.com/superbenefit/governance/blob/main/GOVERNANCE.md) to understand SuperBenefit's governance structure, and the [Repository Update Policy](policies/metagovernance/state/repository-update-policy.md) for how this repository is maintained. Then explore the specific readme files in areas where you plan to contribute:
 
-- **Community Agreement modifications**: [agreements/community/readme.md](agreements/community/readme.md)
-- **Operational Agreement modifications**: [agreements/dao/readme.md](agreements/dao/readme.md)  
+- **Community Agreement modifications**: [agreements/community/readme.md](https://github.com/superbenefit/governance/blob/main/agreements/community/readme.md)
+- **Operational Agreement modifications**: [agreements/dao/readme.md](https://github.com/superbenefit/governance/blob/main/agreements/dao/readme.md)  
 - **Policy development**: Domain-specific readme files in [policies/](policies/)
-- **Proposal processing**: [proposals/readme.md](proposals/readme.md)
-- **Repository maintenance**: [policies/metagovernance/state/readme.md](policies/metagovernance/state/readme.md)
+- **Proposal processing**: [proposals/readme.md](https://github.com/superbenefit/governance/blob/main/proposals/readme.md)
+- **Repository maintenance**: [policies/metagovernance/state/readme.md](https://github.com/superbenefit/governance/blob/main/policies/metagovernance/state/readme.md)
 
 Each readme file contains detailed workflows and instructions for performing specific governance functions within that domain. These workflows serve as implementation guides for both human and AI contributors, providing step-by-step procedures for maintaining governance documentation that accurately reflects SuperBenefit's collective decisions.
 
 ## Questions and Support
 
-For questions about contribution procedures, governance authority, or repository workflows, consult the relevant readme files first, then engage through established governance spaces. SuperBenefit's governance succeeds through active participation from contributors who understand that coordination mechanisms must serve changing circumstances while preserving alignment with our core values.
+For questions about contribution procedures, governance authority, or repository workflows, consult the relevant readme files first, then ask in a GitHub issue or on [SuperBenefit's Discord](https://discord.gg/DMezXT7UAt). SuperBenefit's governance succeeds through active participation from contributors who understand that coordination mechanisms must serve changing circumstances while preserving alignment with our core values.
 
 The repository evolves through thoughtful contributions that maintain the balance between responsive adaptation and governance integrity, creating coordination infrastructure that enables rather than constrains effective collaboration across SuperBenefit's diverse network.

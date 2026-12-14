@@ -72,7 +72,7 @@ SuperBenefit's governance evolves through active participation from community me
 
 For those interested in contributing to governance documentation or participating in governance development, start with our [contribution guidelines](CONTRIBUTING.md) which explain our governance authority structure and direct you to specific workflows for different types of contributions.
 
-Changes to governance documentation follow established processes that balance accessibility with accountability. Our [governance framework](GOVERNANCE.md) explains how repository maintenance integrates with our multi-stakeholder governance structure, ensuring that all changes reflect legitimate collective decisions rather than individual preferences.
+Changes to governance documentation follow established processes that balance accessibility with accountability. [SuperBenefit's governance document](https://github.com/superbenefit/governance/blob/main/GOVERNANCE.md) explains who governs SuperBenefit and how proposals work, and the [Repository Update Policy](policies/metagovernance/state/repository-update-policy.md) explains how this documentation is kept up to date, so that all changes reflect legitimate collective decisions rather than individual preferences. Draft proposals are discussed as [issues in the governance repository](https://github.com/superbenefit/governance/issues/new/choose) and on Discord.
 
 ## Getting Help and Staying Connected
 
