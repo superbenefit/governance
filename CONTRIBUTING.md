@@ -18,7 +18,7 @@ Changes to the documents themselves are made in a pull request. The pull request
 SuperBenefit has two areas of governance.
 
 - **Community governance** includes everyone who takes part in SuperBenefit. It covers matters that affect the wider community, its culture and its shared values, including the community agreements and community policies.
-- **Operational governance** includes the contributors who take on roles in SuperBenefit DAO. It covers resources, projects and how the organization is structured, including the DAO agreements and operational policies.
+- **Operational governance** is SuperBenefit DAO's. Its members are Cells, the teams that carry out SuperBenefit's work, and only Cells vote. Individuals take part as contributors through a Cell. It covers resources, projects and how the organization is structured, including the DAO agreements and operational policies.
 
 A change to an agreement or policy has to come from the area that owns it. A change that affects both needs approval from both. Governing bodies can delegate policy decisions in their area to roles, which can then make those changes without a full proposal. [GOVERNANCE.md](https://github.com/superbenefit/governance/blob/main/GOVERNANCE.md) describes the bodies and how they vote.
 
