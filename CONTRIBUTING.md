@@ -49,7 +49,7 @@ Update [document name]: [brief description]
 
 ## Recording approved proposals
 
-When a proposal is approved, it is added to the archive in this repository with its full text, the vote result and what was done. The [Proposal Archive Template](policies/metagovernance/state/proposal-archive-template.md) gives the format, and [proposals/readme.md](https://github.com/superbenefit/governance/blob/main/proposals/readme.md) gives the steps.
+When a proposal is approved, it is added to the archive in this repository with its full text, the vote result and what was done. The [Proposal Archive Template](policies/metagovernance/state/proposal-archive-template.md) gives the format.
 
 ## Questions
 
