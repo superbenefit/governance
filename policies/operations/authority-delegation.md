@@ -17,4 +17,4 @@ Roles holding delegated authority maintain transparency through regular reportin
 
 ## Documentation
 
-All role delegations and authorities are documented in the Hats Tree, which serves as the onchain source of truth for role structures and permissions. The DAO State documents the policies, agreements, and proposals that establish governance frameworks, while the Hats Tree implements the actual role authorities. This separation ensures clear distinction between governance decisions (DAO State) and their technical implementation (Hats Tree).
+All role delegations and authorities are documented in the Hats Tree, which serves as the onchain source of truth for role structures and permissions. The governance repository documents the agreements and policies that establish governance frameworks, and the governance site records the decided proposals, while the Hats Tree implements the actual role authorities. This keeps governance decisions separate from their technical implementation in the Hats Tree.

@@ -3,7 +3,7 @@ title: Contributing to SuperBenefit's governance
 description: How to discuss, propose and record changes to SuperBenefit's agreements and policies
 ---
 
-This repository is the official record of SuperBenefit's agreements, policies and governance decisions. This guide covers how to take part in changing them and how the record is kept.
+This repository is the official record of SuperBenefit's agreements and policies. The [governance site](https://governance.superbenefit.org/proposals/) is the official record of decided proposals. This guide covers how to take part in changing them and how the records are kept.
 
 ## Discussing and proposing changes
 

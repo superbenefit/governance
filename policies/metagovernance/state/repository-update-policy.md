@@ -7,7 +7,7 @@ This document establishes the framework for maintaining and updating the SuperBe
 
 ## Policy Purpose and Scope
 
-The SuperBenefit DAO governance repository serves as the canonical source of truth for our organizational agreements, policies, and governance history. Unlike traditional organizations where governance documents might be scattered across various platforms or controlled by central authorities, our distributed approach requires clear protocols for maintaining this shared documentation.
+The SuperBenefit DAO governance repository serves as the canonical source of truth for our organizational agreements and policies. Decided proposals are recorded on the governance site, as set out under Proposal Records below. Unlike traditional organizations where governance documents might be scattered across various platforms or controlled by central authorities, our distributed approach requires clear protocols for maintaining this shared documentation.
 
 State management policies create the necessary structure to ensure that governance documentation remains accurate, accessible, and reflective of actual collective decisions rather than individual interpretations. These policies distinguish between different types of updates based on their significance and potential impact on organizational governance, applying appropriate approval processes for each category.
 
@@ -75,4 +75,4 @@ These state management policies themselves are subject to review and modificatio
 
 Regular review of state management effectiveness should consider whether current policies adequately support governance transparency, enable responsive documentation updates, prevent inappropriate modifications, and serve the broader community's needs. Feedback from repository users and governance participants should inform policy improvements.
 
-The goal of state management remains supporting our distributed governance model by providing reliable, accessible, and accurate documentation of our collective agreements and decisions. These policies succeed when they enable effective governance participation rather than creating barriers to community engagement or repository maintenance.
+The goal of state management remains supporting our distributed governance model by providing reliable, accessible, and accurate documentation of our collective agreements and policies. These policies succeed when they enable effective governance participation rather than creating barriers to community engagement or repository maintenance.
