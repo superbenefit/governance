@@ -7,5 +7,5 @@ The [governance site](https://governance.superbenefit.org/proposals/) is the off
 
 Two things complete the record:
 
-- **The discussion:** the proposal's GitHub issue in this repository, with what was said or decided on Discord added as comments. Link the issue in the proposal's description so the two can be found from each other.
+- **The discussion:** the proposal's issue in the [governance repository](https://github.com/superbenefit/governance) on GitHub, with what was said or decided on Discord added as comments. Link the issue in the proposal's description so the two can be found from each other.
 - **The changes:** a proposal that changes an agreement or policy comes with a pull request. The pull request links to the issue and, once the proposal is decided, to its page on the governance site.

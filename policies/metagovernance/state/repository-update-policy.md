@@ -41,7 +41,7 @@ Approved operating agreement modifications must be implemented consistently acro
 
 ### Proposal Records
 
-The [governance site](https://governance.superbenefit.org/proposals/) is the official record of decided proposals. It shows every on-chain proposal with its votes and actions, and SuperBenefit's earlier Snapshot proposals, read from the chain and from Snapshot by the governance server. No separate record is kept in this repository.
+The [governance site](https://governance.superbenefit.org/proposals/) is the official record of decided proposals. It shows every on-chain proposal with its votes and actions, and SuperBenefit's earlier Snapshot proposals, read from the chain and from Snapshot by the governance server. No separate record is kept in the governance repository.
 
 The discussion behind a proposal stays in its GitHub issue, and changes to agreements or policies that it approves are made in pull requests that link to that issue and to the proposal on the governance site.
 
