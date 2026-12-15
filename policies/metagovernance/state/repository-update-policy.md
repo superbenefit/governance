@@ -39,13 +39,11 @@ All operating agreement changes must be reviewed for legal compliance and organi
 
 Approved operating agreement modifications must be implemented consistently across all relevant documentation, ensuring that legal documents, governance policies, and operational procedures remain aligned. This consistency prevents confusion and maintains the integrity of our governance framework.
 
-### Archive Maintenance
+### Proposal Records
 
-Governance archives should be updated promptly as new decisions are made and implemented. Archive maintenance creates historical records that support accountability and institutional learning while providing context for future governance decisions.
+The [governance site](https://governance.superbenefit.org/proposals/) is the official record of decided proposals. It shows every on-chain proposal with its votes and actions, and SuperBenefit's earlier Snapshot proposals, read from the chain and from Snapshot by the governance server. No separate record is kept in this repository.
 
-Proposal archives must be updated whenever formal governance proposals reach resolution, regardless of outcome. Archive entries should include the complete proposal text, discussion context, voting results, and implementation status to provide comprehensive historical records.
-
-Treasury and resource allocation decisions should be documented in appropriate archives along with their governance approval records. This documentation creates transparency about resource stewardship and enables communities to verify that approved allocations are implemented as intended.
+The discussion behind a proposal stays in its GitHub issue, and changes to agreements or policies that it approves are made in pull requests that link to that issue and to the proposal on the governance site.
 
 ## Governance Integration Principles
 
@@ -59,7 +57,7 @@ Disputes regarding repository content or state management should be addressed th
 
 Repository maintainers are responsible for ensuring that implemented changes accurately reflect approved governance decisions. This includes verifying that changes adhere to authorized modifications, reviewing documentation for internal consistency, and maintaining clear connections between governance decisions and their implementation.
 
-All state changes should be documented in the governance archive along with references to the authorizing governance decisions. This documentation creates traceable connections between community decisions and repository modifications, supporting accountability and historical understanding.
+Each change to an agreement or policy is made in a pull request that links to the decision that approved it, so the repository's history shows which decision led to which change.
 
 Minor corrections such as typographical errors, broken links, or formatting improvements may be made without formal governance approval, provided they do not alter content meaning. Such changes should be communicated to the community and reviewed during regular governance meetings to ensure transparency.
 

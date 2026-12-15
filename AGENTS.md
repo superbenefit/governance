@@ -9,7 +9,7 @@ This repository holds SuperBenefit's governance documents: agreements, policies 
 | `index.md` | Short overview of the documents; served by the API, but the site has its own home page |
 | `agreements/` | `community/` and `dao/` agreements (including the DAO operating agreement) |
 | `policies/` | `metagovernance/` (voting, proposal, amendment, dispute, General Circle, `state/`), `operations/`, `platforms/` (including `hats/`) |
-| `proposals/` | `templates/` (treasury, protocol, metagovernance) and a readme; records of decided proposals go here, in the format of the Proposal Archive Template (none yet) |
+| `proposals/` | `templates/` (treasury, protocol, metagovernance) and a readme; the governance site is the record of decided proposals, so none are kept here |
 | `readme.md` in each folder | A short note for maintainers on that folder |
 | `GOVERNANCE.md` | The DAO's governance document under DAOIP-2: who governs, what membership means, how proposals work |
 | `README.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` | Repository documents |

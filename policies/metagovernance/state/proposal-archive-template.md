@@ -1,48 +1,11 @@
 ---
-title: Proposal Archive Template
-description: The format for recording a decided proposal in the governance repository
+title: Proposal Records
+description: Where decided proposals are recorded, and what to link so the record is complete
 ---
 
-Use this template to record a proposal once it has been decided, whether it passed or not. Each record is a Markdown file in `proposals/`, named with the decision date and a short title, for example `2026-03-15-general-circle-formation.md`.
+The [governance site](https://governance.superbenefit.org/proposals/) is the official record of decided proposals. For each on-chain proposal it shows the body that decided it, the proposal text, the vote result and the actions carried out. It also shows SuperBenefit's earlier Snapshot proposals. The governance server reads all of this from the chain and from Snapshot, so nobody has to copy it by hand.
 
-The governance site already shows every on-chain proposal, with its votes and actions, and SuperBenefit's earlier Snapshot proposals. The record here adds what the chain doesn't hold: the full proposal text as discussed, where it was discussed, and what was done afterwards.
+Two things complete the record:
 
-## What a record includes
-
-- **Title and summary:** the proposal's title as submitted and one sentence on what it does.
-- **Type:** treasury, protocol or metagovernance, from the proposal's `Proposal type:` line.
-- **Proposed by:** who wrote and submitted it.
-- **Body:** which body decided it: Community Governance, Operational Governance, the General Circle or an admin.
-- **Discussion:** the GitHub issue where it was drafted and discussed.
-- **Decision:** its page on the [governance site](https://governance.superbenefit.org/proposals/), or the off-chain record where the body decided off-chain.
-- **Outcome:** passed, rejected or withdrawn, with the vote result.
-- **Changes:** the pull requests that changed agreements or policies because of it.
-- **Implementation:** what was done and whether it is finished.
-
-## Template
-
-```markdown
----
-title: [Proposal title]
-description: [One sentence on what the proposal does]
----
-
-**Type:** [Treasury / Protocol / Metagovernance]
-**Proposed by:** [Name or address]
-**Body:** [Community Governance / Operational Governance / General Circle / Admin]
-**Discussion:** [Link to the GitHub issue]
-**Decision:** [Link to the proposal on the governance site]
-**Outcome:** [Passed / Rejected / Withdrawn], [vote result]
-
-## Proposal
-
-[The full proposal text as it was decided]
-
-## Changes
-
-- [Link to each pull request that changed an agreement or policy]
-
-## Implementation
-
-[What was done, and whether it is finished]
-```
+- **The discussion:** the proposal's GitHub issue in this repository, with what was said or decided on Discord added as comments. Link the issue in the proposal's description so the two can be found from each other.
+- **The changes:** a proposal that changes an agreement or policy comes with a pull request. The pull request links to the issue and, once the proposal is decided, to its page on the governance site.

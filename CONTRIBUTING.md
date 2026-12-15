@@ -47,9 +47,9 @@ Update [document name]: [brief description]
 [Reference to proposal/decision number]
 ```
 
-## Recording approved proposals
+## Recording decided proposals
 
-When a proposal is approved, it is added to the archive in this repository with its full text, the vote result and what was done. The [Proposal Archive Template](policies/metagovernance/state/proposal-archive-template.md) gives the format.
+The [governance site](https://governance.superbenefit.org/proposals/) is the official record of decided proposals, with their text, votes and actions. Nothing needs to be copied into this repository. Link the proposal's issue in its description, and link each pull request it leads to back to the issue and to the proposal's page on the site. [Proposal Records](policies/metagovernance/state/proposal-archive-template.md) has the details.
 
 ## Questions
 
