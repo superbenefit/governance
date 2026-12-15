@@ -47,4 +47,4 @@ The [Amendment Policy](https://github.com/superbenefit/governance/blob/main/poli
 
 Some rights cannot be amended away: Members' voting rights, SuperBenefit DAO's non-profit status, and its governance by more than one group of stakeholders.
 
-The [governance repository](https://github.com/superbenefit/governance) keeps the agreements, policies and proposal archive. The [Repository Update Policy](https://github.com/superbenefit/governance/blob/main/policies/metagovernance/state/repository-update-policy.md) says which changes need a governance decision and which maintainers can make directly, such as fixing a typo or a broken link.
+The [governance repository](https://github.com/superbenefit/governance) keeps the agreements and policies. The [governance site](https://governance.superbenefit.org/proposals/) is the official record of decided proposals. The [Repository Update Policy](https://github.com/superbenefit/governance/blob/main/policies/metagovernance/state/repository-update-policy.md) says which changes need a governance decision and which maintainers can make directly, such as fixing a typo or a broken link.

@@ -1,20 +1,19 @@
 # AGENTS.md
 
-This repository holds SuperBenefit's governance documents: agreements, policies and the proposal archive, as Markdown. It has no code, no package.json and no build. The governance server (superbenefit/governance-server) loads the published documents on every push to `main`, through this repository's push webhook, and serves them at `/api/v1/documents`. When they change, it starts a build of governance-site, which renders them with Starlight.
+This repository holds SuperBenefit's governance documents: agreements, policies and proposal templates, as Markdown. It has no code, no package.json and no build. The governance server (superbenefit/governance-server) loads the published documents on every push to `main`, through this repository's push webhook, and serves them at `/api/v1/documents`. When they change, it starts a build of governance-site, which renders them as pages (plain Astro).
 
 ## Layout
 
 | Path | Contents |
 |---|---|
-| `index.md` | Home page of the governance docs |
+| `index.md` | Short overview of the documents; served by the API, but the site has its own home page |
 | `agreements/` | `community/` and `dao/` agreements (including the DAO operating agreement) |
 | `policies/` | `metagovernance/` (voting, proposal, amendment, dispute, General Circle, `state/`), `operations/`, `platforms/` (including `hats/`) |
-| `proposals/` | Proposal archive (index and readme only today) |
-| `readme.md` in each folder | Maintainer notes for that folder |
+| `proposals/` | `templates/` (treasury, protocol, metagovernance) and a readme; the governance site is the record of decided proposals, so none are kept here |
+| `readme.md` in each folder | A short note for maintainers on that folder |
 | `GOVERNANCE.md` | The DAO's governance document under DAOIP-2: who governs, what membership means, how proposals work |
 | `README.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` | Repository documents |
 | `.github/ISSUE_TEMPLATE/`, `.github/pull_request_template.md` | Issue forms for draft proposals, policy updates and agreement updates, and the pull request template |
-| `config.json` | `showSidebar: true` |
 
 ## What the site publishes
 
