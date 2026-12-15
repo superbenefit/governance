@@ -102,7 +102,7 @@ flowchart TD
 
 **Proposal Requirements**: Modification proposals must clearly identify what sections are being changed, provide rationale for the changes, and demonstrate how modifications support SuperBenefit's mission and community wellbeing.
 
-**Pull Request Integration**: Following the framework established in [GOVERNANCE.md](../../GOVERNANCE.md), proposals requiring agreement changes are submitted as pull requests containing both the proposal document and the specific changes to agreement text.
+**Pull Request Integration**: Following [GOVERNANCE.md](../../GOVERNANCE.md), a proposal to change an agreement starts as an issue in this repository, and the specific changes to agreement text are submitted as a pull request alongside it.
 
 **Community Review**: The proposal undergoes community governance deliberation, allowing all community members to provide input on changes to foundational cultural agreements.
 

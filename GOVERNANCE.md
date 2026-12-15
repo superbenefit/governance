@@ -1,198 +1,50 @@
 ---
-title: SuperBenefit DAO Governance Repository Maintenance
-description: Framework for maintaining and evolving SuperBenefit DAO's governance repository
+title: SuperBenefit governance
+description: Who governs SuperBenefit, what membership means, and how proposals are made and decided
 ---
 
-This document establishes the framework for maintaining and evolving SuperBenefit DAO's governance repository. This repository serves as the canonical source of truth for our agreements, policies, and governance history, enabling transparent coordination across our purpose-aligned network of autonomous teams and diverse community participants.
+This is SuperBenefit's governance document. It explains who makes decisions, what membership means in each part of SuperBenefit, and how proposals are discussed, decided and recorded. Under the [DAOIP-2 standard](https://github.com/metagov/daostar/blob/main/DAOIPs/daoip-2.md), SuperBenefit DAO's daoURI document gives this file as its `governanceURI`, so tools that read the DAO's record can show it.
 
-## Purpose and Foundational Principles
+SuperBenefit is a purpose-aligned network of small, autonomous teams using emerging technologies for systems transformation. SuperBenefit DAO is its operational body: SuperBenefit DAO LLC, a non-profit Marshall Islands DAO LLC set up by its [Operating Agreement](https://github.com/superbenefit/governance/blob/main/agreements/dao/operating-agreement.md). SuperBenefit and SuperBenefit DAO are not the same thing. The community decides cultural and social matters, and the DAO decides business operations.
 
-SuperBenefit DAO's governance repository functions as coordination infrastructure that enables our community and organization to work together effectively while maintaining distinct identities, needs, and contributions. Rather than imposing uniform frameworks, this repository documents coordination mechanisms that enable different participants to contribute meaningfully while maintaining coherence around our shared mission.
+## The DAO on chain
 
-The repository creates coordination infrastructure rather than rigid control mechanisms, establishing clear boundaries and interfaces that enable diverse participants to coordinate spontaneously around shared purpose. This approach recognizes that effective coordination within SuperBenefit often emerges organically when appropriate frameworks exist to support it.
+SuperBenefit's on-chain governance runs on one Aragon OSx DAO on Ethereum mainnet, `sb.dao.eth`, at address `0x652Bfd63FE50Ea2F6D0163a7FAF1E8f21C2870CD`. Each governance body is a plugin installed on that DAO, and its contract decides what the body can do. The [Voting Policy](https://github.com/superbenefit/governance/blob/main/policies/metagovernance/voting-policy.md) records the rules set in those contracts. Where the policy and the contracts differ, the contracts decide what happens on chain, and the policy is updated to match.
 
-The repository maintains dynamic alignment between documentation and actual coordination practices, ensuring our recorded governance accurately reflects how groups actually work together rather than aspirational frameworks. All changes to repository content must trace to legitimate governance decisions made through processes that provide appropriate opportunities for different participant types to engage meaningfully in decision-making.
+| Body | Who it is | How it decides |
+| --- | --- | --- |
+| Community Governance | The SuperBenefit community, voting with delegated $SPRB | A vote of delegated $SPRB. Proposers need 10,000 $SPRB of voting power. Voting lasts at least 14 days, more than 50% of yes and no votes must be yes, and votes cast must reach 10% of the $SPRB supply. For now its proposals can only change the DAO's metadata. |
+| Operational Governance | SuperBenefit DAO's members, which are its Cells | A multisig where 2 of its 2 signers must approve. |
+| General Circle | 5 to 6 active participants who coordinate across SuperBenefit's bodies | A multisig where 3 of its 6 signers must approve. |
+| Admin | Two admin addresses | Each admin can execute an action alone, with no vote. |
 
-## Repository Relationship to SuperBenefit's Governance System
+Anyone can execute a proposal that has passed in Community Governance, Operational Governance or the General Circle.
 
-The repository documents and implements coordination mechanisms developed through SuperBenefit's governance processes rather than creating governance unilaterally. This preserves legitimacy by ensuring documented frameworks reflect decisions made through inclusive processes that respected different participant perspectives and needs.
+The governance server publishes the DAO's current members, proposals, votes, bodies and permissions, starting from <https://governance.superbenefit.org/api/v1/dao>. The [governance site](https://governance.superbenefit.org) shows the same records as web pages.
 
-SuperBenefit operates through a membership structure recognizing two primary domains of participation, each with its own governance authority. Community governance includes all SuperBenefit community members and addresses matters affecting the broader ecosystem, cultural standards, and shared values. Operational governance includes SuperBenefit DAO contributors who take on formal roles and addresses resource allocation, project coordination, and organizational structure.
+## Membership
 
-```mermaid
-graph TD
-    A[SuperBenefit Community Members] --> B[Community Governance]
-    C[SuperBenefit DAO Contributors] --> D[Operational Governance]
-    
-    B --> E[Community Agreements]
-    B --> F[Community Policies]
-    
-    D --> G[Operational Agreements]
-    D --> H[Operational Policies]
-    
-    E --> I[Repository Documentation]
-    F --> I
-    G --> I
-    H --> I
-    
-    I --> J[Coordination Infrastructure]
-    
-    style A fill:#e1f5fe
-    style C fill:#f3e5f5
-    style I fill:#e8f5e8
-    style J fill:#fff3e0
-```
+**SuperBenefit Community.** Everyone who takes part in SuperBenefit's spaces is part of the community, and the [Community Agreements](https://github.com/superbenefit/governance/blob/main/agreements/community/index.md) and the [Code of Conduct](https://github.com/superbenefit/governance/blob/main/CODE_OF_CONDUCT.md) apply to them all. Community Governance votes with $SPRB, which stands for reputation and governance rights in SuperBenefit, not ownership or an economic interest. $SPRB counts toward a vote only once it is delegated, either to the holder's own address or to someone they trust to vote for them. Voting power on a proposal is fixed when the proposal is created.
 
-Each repository change must trace to legitimate authority gained through appropriate governance processes. When gaps emerge between documented coordination mechanisms and actual practices, resolution requires determining whether practices should align with existing frameworks or whether governance processes should develop updated approaches that better serve current participant configurations.
+**SuperBenefit DAO.** Under the Operating Agreement, the DAO's members are Cells: autonomous teams that carry out SuperBenefit's purpose, each identified by a permissioned multisig wallet. Only Cells vote in the DAO's governance. Individuals take part as Contributors through a Cell, and the [Contributor Eligibility Policy](https://github.com/superbenefit/governance/blob/main/policies/operations/contributor-eligibility.md) sets out what that takes. Contributors also take part directly in community governance.
 
-## Agreement Governance and Modification Processes
+**General Circle.** The [General Circle Policy](https://github.com/superbenefit/governance/blob/main/policies/metagovernance/general-circle-policy.md) sets out how the Circle works. Its members are volunteers chosen by its existing members. It acts only within the authority the community and the DAO delegate to it, and it is the default delegate for operational matters that are not delegated elsewhere or kept for the Cells to decide.
 
-SuperBenefit's agreements establish foundational relationships that enable coordination across our diverse network. These agreements are governed by their respective membership classes, ensuring no single governance body can bind others to agreements they did not collectively approve.
+## How proposals work
 
-Community agreements establishing cultural foundations and behavioral expectations for all SuperBenefit participants are governed through community governance processes. All community members have voice in shaping these agreements through established proposal and deliberation processes. Changes require formal proposals submitted to community governance, ensuring broad participation in modifications to our cultural foundations.
+Every proposal goes through four phases: propose, decide, execute and evaluate. The [Proposal Policy](https://github.com/superbenefit/governance/blob/main/policies/metagovernance/proposal-policy.md) sets the common standards, and each body keeps its own rules for who may submit to it.
 
-Operational agreements defining structures and processes within SuperBenefit DAO are governed through operational governance processes including SuperBenefit DAO contributors. These address decision-making frameworks, resource allocation systems, and coordination mechanisms enabling effective organizational function. Modifications must originate from formal proposals submitted through SuperBenefit DAO's governance processes.
+1. **Draft and discuss.** A draft proposal starts as an issue in the [governance repository](https://github.com/superbenefit/governance/issues/new/choose), using the template for a proposal, a policy update or an agreement update. SuperBenefit discusses governance in that issue and on [SuperBenefit's Discord](https://discord.gg/DMezXT7UAt). When the discussion moves forward on Discord, someone adds what was said or decided there as a comment on the issue, with a link, so the issue holds the whole record.
+2. **Write it up by type.** Every proposal uses one of the [DAOIP-4](https://github.com/metagov/daostar/blob/main/DAOIPs/daoip-4.md) proposal types: treasury, protocol or metagovernance. Each category has a [template](https://github.com/superbenefit/governance/tree/main/proposals/templates). Its first line, `Proposal type:`, stays at the top of the proposal so the type is recorded with it.
+3. **Change the documents alongside it.** A proposal that changes an agreement or policy comes with a pull request to the governance repository holding the exact changes. The pull request is merged only once the proposal is approved.
+4. **Decide.** The proposal goes to the body with authority over the matter and is decided under that body's rules: on chain for major changes, or through the off-chain process the body's agreements set for minor ones. Proposals that affect shared resources, such as the ENS token, Top Hat administration or the community treasury, are coordinated between the bodies they affect.
+5. **Execute and record.** A passed proposal is carried out, and every proposal's outcome is recorded, whether it passed or not. The governance server reads every on-chain proposal and vote, along with SuperBenefit's earlier Snapshot proposals.
+6. **Evaluate.** Outcomes are reviewed against what the proposal set out to do, which can lead to new proposals.
 
-Constitutional elements that explicitly affect relationships between membership classes or SuperBenefit's fundamental structure require broader governance processes including input from affected participant types. These elements are documented within the Operating Agreement and relevant agreements, reflecting their foundational nature and broad applicability.
+## Changing agreements and policies
 
-All agreement modifications follow established proposal processes within respective governance domains. Proposals must clearly identify changes being made, provide rationale for necessity, and demonstrate alignment with SuperBenefit's purpose and values. Agreement changes require repository implementation only after formal approval through appropriate governance processes.
+The [Amendment Policy](https://github.com/superbenefit/governance/blob/main/policies/metagovernance/amendment-policy.md) separates major changes from minor ones. Major changes, including any change to the Operating Agreement, go through on-chain governance in the contract of the body that owns them. Minor changes inside a policy domain follow that domain's own process. Community agreements change only through community governance, and the DAO's agreements only through operational governance. A change that affects the relationship between the community and the DAO, or SuperBenefit's basic structure, needs the approval of the bodies it affects.
 
-## Policy Governance and Domain Authority
+Some rights cannot be amended away: Members' voting rights, SuperBenefit DAO's non-profit status, and its governance by more than one group of stakeholders.
 
-SuperBenefit's policies translate foundational agreements into practical coordination mechanisms across different activity domains. Policy governance follows the same membership-based authority structure as agreements, with additional delegation mechanisms enabling responsive policy development within established boundaries.
-
-Community and operational governance bodies may make high-level policy decisions directly through proposal processes, establishing frameworks guiding coordination within respective domains. More commonly, these bodies delegate policy-making authority through agreements, creating specialized policy domains managed by specific roles, circles, or teams.
-
-```mermaid
-graph TD
-    A[Community Governance] --> B[Direct Policy Decisions]
-    A --> C[Delegate to Policy Roles]
-    
-    D[Operational Governance] --> E[Direct Policy Decisions]
-    D --> F[Delegate to Policy Roles]
-    
-    C --> G[Cells]
-    C --> H[General Circle]
-    C --> I[Workstreams]
-    
-    F --> G
-    F --> H
-    F --> I
-    
-    G --> J[Operational Policies]
-    H --> K[Platform Policies]
-    I --> K
-    
-    B --> M[Metagovernance Policies]
-    E --> J
-    
-    style A fill:#e1f5fe
-    style D fill:#f3e5f5
-    style G fill:#fff3e0
-    style H fill:#fff3e0
-    style I fill:#fff3e0
-```
-
-Policy domains operate with appropriate autonomy within boundaries established by their delegating governance body. These delegations respect SuperBenefit's subsidiarity principle by placing decision-making authority with those closest to the impact. Policy-making roles decide their own processes for managing policies within domains, provided these processes are published publicly and remain accessible to relevant stakeholders.
-
-Policy changes can be implemented through decisions from delegated policy-making roles without requiring formal proposals to broader governance bodies, enabling responsive adaptation to changing circumstances. Cross-domain policy changes or modifications affecting fundamental governance structures require approval from governance bodies with authority over affected domains.
-
-## Proposal Processes and Repository Integration
-
-SuperBenefit's proposal system creates pathways for authorized participants to suggest changes through established governance processes. Any authorized proposer may submit proposals to governance spaces they can access, with authorization criteria published in relevant metagovernance policies.
-
-Proposals requiring repository content changes are submitted as pull requests containing both the proposal document and specific changes that would be made to governance documentation if approved. This integration ensures governance decisions translate directly into documentation updates while maintaining clear connections between collective decisions and their implementation.
-
-```mermaid
-flowchart TD
-    A[Authorized Proposer] --> B{Repository Changes Needed?}
-    
-    B -->|Yes| C[Submit Pull Request<br/>with Proposal + Changes]
-    B -->|No| D[Submit Proposal Only]
-    
-    C --> E[Governance Review<br/>& Deliberation]
-    D --> E
-    
-    E --> F{Proposal Approved?}
-    
-    F -->|Yes, with repo changes| G[Merge Pull Request<br/>Update Repository]
-    F -->|Yes, no repo changes| H[Archive Proposal Only]
-    F -->|No| I[Archive as Rejected]
-    
-    G --> J[Update Proposal Archive]
-    H --> J
-    I --> J
-    
-    J --> K[Repository State Updated]
-    
-    style A fill:#e1f5fe
-    style E fill:#fff3e0
-    style G fill:#e8f5e8
-    style K fill:#e8f5e8
-```
-
-Not all proposals require repository modifications beyond archival documentation. Proposals regarding resource allocation, role selection, or other governance actions that don't change foundational agreements typically require only addition to the proposal archive. However, all proposal outcomes are documented in the archive, creating comprehensive historical records of SuperBenefit's governance evolution.
-
-The proposal process follows established metagovernance policies unless specific policy domains have established alternative processes within their delegated authority. Default rules apply to all proposals unless explicitly overridden by domain-specific policies remaining within established authority boundaries.
-
-## Repository Maintenance and Quality Assurance
-
-Repository maintenance balances responsive updates with governance integrity through established protocols distinguishing between different content change types. Administrative updates such as contact information, project status, and organizational details may be made by repository maintainers without formal governance approval, provided changes are communicated to relevant governance spaces.
-
-```mermaid
-flowchart TD
-    A[Repository Change Needed] --> B{Type of Change?}
-    
-    B -->|Administrative Info| C[Maintainer Updates Directly]
-    B -->|Minor Corrections<br/>Typos, Links, Format| D[Maintainer Updates Directly]
-    B -->|Agreements| E[Requires Governance Approval]
-    B -->|Policies| F[Requires Domain Authority Approval]
-    B -->|Governance Structure| G[Requires Governance Approval]
-    
-    C --> H[Communicate to Community]
-    D --> H
-    
-    E --> I[Community or Operational<br/>Governance Process]
-    F --> J[Policy Domain<br/>Decision Process]
-    G --> I
-    
-    I --> K{Approved?}
-    J --> K
-    
-    K -->|Yes| L[Implement Changes]
-    K -->|No| M[Document Decision<br/>No Changes]
-    
-    H --> N[Archive if Contested]
-    L --> O[Update Archive]
-    M --> O
-    N --> O
-    
-    style C fill:#e8f5e8
-    style D fill:#e8f5e8
-    style E fill:#fff3e0
-    style F fill:#fff3e0
-    style G fill:#fff3e0
-    style L fill:#e8f5e8
-```
-
-Changes to agreements, policies, and governance structures require formal approval through appropriate governance processes before implementation. Repository maintainers verify that implemented changes accurately reflect approved governance decisions, maintain internal documentation consistency, and preserve clear connections between collective decisions and their documentation.
-
-Minor corrections including typographical errors, formatting improvements, and broken link repairs may be implemented without formal approval provided they do not alter content meaning. Such changes are communicated to relevant governance spaces and reviewed during regular governance activities to maintain transparency.
-
-Quality assurance includes regular review of cross-references, terminology consistency, and navigation accessibility to ensure the repository serves diverse participants effectively. Repository maintainers collaborate with governance facilitators and community members to identify improvement areas and implement changes enhancing usability while maintaining governance integrity.
-
-## Conflict Resolution and Appeals
-
-Disputes regarding repository content, state management, or implementation of governance decisions are addressed through SuperBenefit's established dispute resolution mechanisms. These processes provide structured pathways for raising concerns and seeking resolution while maintaining governance legitimacy and community relationships.
-
-When community members disagree about policy interpretation, documentation accuracy, or implementation approaches, they engage established processes rather than operating on conflicting assumptions that could undermine coordination. Dispute resolution emphasizes learning and relationship repair while addressing substantive governance effectiveness concerns.
-
-Appeals regarding repository changes that allegedly misrepresent approved governance decisions utilize processes integrated with broader governance oversight mechanisms. These enable review and correction while maintaining accountability for repository stewardship that honors collective governance rather than individual preferences.
-
-## Evolution and Continuous Improvement
-
-This governance document itself evolves through SuperBenefit's established governance processes, ensuring repository maintenance remains subject to community authority rather than being modified through administrative convenience. When coordination frameworks require modification, they follow community processes welcoming participation from different participant types.
-
-Regular evaluation of repository effectiveness considers whether current approaches adequately support governance transparency, enable responsive documentation updates, prevent inappropriate modifications, and serve diverse community needs. Feedback from repository users and governance participants informs ongoing improvements to both content and maintenance processes.
-
-The repository succeeds when it enables effective coordination that enhances collective capacity across diverse participant types rather than requiring conformity to single coordination approaches. SuperBenefit's governance repository maintenance balances stability with adaptation, preserving institutional memory while remaining responsive to changing coordination needs and participant configurations.
+The [governance repository](https://github.com/superbenefit/governance) keeps the agreements, policies and proposal archive. The [Repository Update Policy](https://github.com/superbenefit/governance/blob/main/policies/metagovernance/state/repository-update-policy.md) says which changes need a governance decision and which maintainers can make directly, such as fixing a typo or a broken link.

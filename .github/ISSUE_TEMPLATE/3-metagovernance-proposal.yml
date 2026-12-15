@@ -1,0 +1,171 @@
+name: "Metagovernance proposal"
+description: "Draft a proposal that changes how SuperBenefit governs itself, such as its settings, structures, delegation, spin-outs or mergers."
+title: "[Metagovernance proposal] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this issue to draft and discuss a proposal before it is decided. SuperBenefit discusses governance in GitHub issues and on [Discord](https://discord.gg/DMezXT7UAt). If the discussion moves forward on Discord, add what was said or decided there as a comment on this issue, with a link to the Discord message, so this issue keeps the whole record.
+
+        When the proposal is ready, it goes to the body chosen below and is decided under that body's rules in the [Voting Policy](https://github.com/superbenefit/governance/blob/main/policies/metagovernance/voting-policy.md). Keep the `Proposal type:` line at the top of the proposal text when it is submitted, as the [Proposal Policy](https://github.com/superbenefit/governance/blob/main/policies/metagovernance/proposal-policy.md) asks. If the proposal changes an agreement or a policy, open a pull request with the exact changes and link it below.
+  - type: dropdown
+    id: body
+    attributes:
+      label: "Deciding body"
+      description: "The governance body that would decide this proposal."
+      options:
+        - "Community Governance"
+        - "Operational Governance"
+        - "General Circle"
+        - "Not decided yet"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposal"
+      description: "The proposal text, from the metagovernance proposal template (https://github.com/superbenefit/governance/blob/main/proposals/templates/metagovernance.md). Fill in each section, and change the Proposal type line if another type on the line beneath it fits better. For another metagovernance type, use the matching sections the template gives under Other metagovernance types."
+      value: |
+        Proposal type: metagov/small-change
+
+        Other types: metagov/major-change, metagov/delegate-governance, metagov/spinout, metagov/merger, metagov/other
+
+        # [Proposal title]
+
+        Use this template for proposals that change how SuperBenefit governs itself: governance parameters, governance structures, delegation, spin-outs and mergers. The first line suits a small change to governance settings such as quorum, thresholds or durations; for any other kind of change, replace `metagov/small-change` with the matching value from the line beneath it, and delete that line and this paragraph before submitting. The sections below follow the DAOIP-4 template for small governance changes. For a major change, a delegate application or a spin-out, use the matching sections under [Other metagovernance types](#other-metagovernance-types) instead. DAOIP-4 has no template for mergers or other metagovernance proposals; start from the sections for a major change.
+
+        ## Title
+
+        What is a complete and transparent title for the proposed change?
+
+        ## Current situation
+
+        Why should we care about changing the parameter?
+
+        ## Proposed change
+
+        What is the parameter set to, and what should it be?
+
+        ## Anticipated impact
+
+        What do you expect will change?
+
+        ## Other metagovernance types
+
+        Replace the sections above with the set below that matches the proposal's type, and delete this heading and the sets you do not use. Metagovernance proposals that affect shared infrastructure should also explain how they affect coordination between governance bodies.
+
+        ### Major governance change
+
+        For `metagov/major-change`, `metagov/merger` and `metagov/other`.
+
+        #### Title
+
+        What is a complete and transparent title for the proposed change?
+
+        #### Summary
+
+        Briefly, what needs to change and why?
+
+        #### Motivation
+
+        Why does the governance structure need a change?
+
+        #### Previous governance structure
+
+        How does the current governance work?
+
+        #### Proposed changes
+
+        What does the proposed system look like?
+
+        #### Specs
+
+        What does each of the changes do? How could they be attacked?
+
+        #### Next steps
+
+        Assuming a positive reception, what happens next?
+
+        ### Delegate governance
+
+        For `metagov/delegate-governance`.
+
+        #### Personal information
+
+        Name or pseudonym, contact information, address and similar details.
+
+        #### Current voting power
+
+        The total of owned voting power and delegations.
+
+        #### Past participation
+
+        How have you been involved in the community?
+
+        #### Why you should be a delegate
+
+        What is your experience and track record?
+
+        #### What you want to see happen
+
+        What changes are you pushing for?
+
+        #### Web3 interests
+
+        What are you a subject-matter expert in? What are your favourite projects and themes?
+
+        #### Conflicts of interest
+
+        Are you an active delegate or investor in competing projects?
+
+        #### Additional information
+
+        Anything else that would help others judge whether you are a good candidate.
+
+        ### Spin-out
+
+        For `metagov/spinout`.
+
+        #### Summary
+
+        Briefly, what is being separated into a new organization, how are tokens being allocated, and who is the new team?
+
+        #### Motivation
+
+        Why should this be spun out? Do current SuperBenefit members benefit from the spin-out?
+
+        #### Token usage
+
+        What is the purpose of the new token?
+
+        #### Token supply
+
+        What is the total supply to be?
+
+        #### Token distribution
+
+        Who receives a share of the new token, how much, and why?
+
+        #### New team overview
+
+        Will the existing team move over, will a new team be hired, or will the team be automated? What is their background and experience?
+
+        #### Relationship with SuperBenefit
+
+        How will assets transition? How much support will there be at transition and afterwards? Is there shared governance or a shared treasury?
+
+        #### Next steps
+
+        What else needs to happen?
+    validations:
+      required: true
+  - type: input
+    id: discord
+    attributes:
+      label: Discord discussion
+      description: "A link to where this is being discussed on Discord, if it is."
+  - type: input
+    id: pull-request
+    attributes:
+      label: Pull request with the changes
+      description: "If the proposal changes an agreement or policy, a link to the pull request that makes those changes."
