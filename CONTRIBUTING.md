@@ -3,11 +3,11 @@ title: Contributing to SuperBenefit's governance
 description: How to discuss, propose and record changes to SuperBenefit's agreements and policies
 ---
 
-This repository is the official record of SuperBenefit's agreements and policies. The [governance site](https://governance.superbenefit.org/proposals/) is the official record of decided proposals. This guide covers how to take part in changing them and how the records are kept.
+The [governance repository](https://github.com/superbenefit/governance) on GitHub is the official record of SuperBenefit's agreements and policies. The [governance site](https://governance.superbenefit.org/proposals/) is the official record of decided proposals. This guide covers how to take part in changing them and how the records are kept.
 
 ## Discussing and proposing changes
 
-SuperBenefit discusses governance in GitHub issues in this repository and on [SuperBenefit's Discord](https://discord.gg/DMezXT7UAt). Draft proposals are issues here. To start one, [open a new issue](https://github.com/superbenefit/governance/issues/new/choose) and choose the form that fits: a treasury, protocol or metagovernance proposal, a policy update, or an agreement update. Each form follows the repository's own templates and policies, so the draft is ready to submit once the discussion settles.
+SuperBenefit discusses governance in issues in the governance repository and on [SuperBenefit's Discord](https://discord.gg/DMezXT7UAt). Draft proposals are issues there too. To start one, [open a new issue](https://github.com/superbenefit/governance/issues/new/choose) and choose the form that fits: a treasury, protocol or metagovernance proposal, a policy update, or an agreement update. Each form follows the repository's own templates and policies, so the draft is ready to submit once the discussion settles.
 
 When a discussion moves forward on Discord, add what was said or decided there as a comment on the matching issue, with a link to the Discord message. The issue then holds the whole record, which helps anyone who joins the discussion later and anyone archiving the proposal.
 
@@ -49,7 +49,7 @@ Update [document name]: [brief description]
 
 ## Recording decided proposals
 
-The [governance site](https://governance.superbenefit.org/proposals/) is the official record of decided proposals, with their text, votes and actions. Nothing needs to be copied into this repository. Link the proposal's issue in its description, and link each pull request it leads to back to the issue and to the proposal's page on the site. [Proposal Records](policies/metagovernance/state/proposal-archive-template.md) has the details.
+The [governance site](https://governance.superbenefit.org/proposals/) is the official record of decided proposals, with their text, votes and actions. Nothing needs to be copied into the governance repository. Link the proposal's issue in its description, and link each pull request it leads to back to the issue and to the proposal's page on the site. [Proposal Records](policies/metagovernance/state/proposal-archive-template.md) has the details.
 
 ## Questions
 
