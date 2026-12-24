@@ -1,0 +1,90 @@
+name: "Add a cell"
+description: "Set up a cell so its name and members show on the governance site."
+title: "[Cell] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to add a cell or change how it is shown. The governance site's [Join page](https://governance.superbenefit.org/members/cells/join/) explains what happens next. A maintainer turns your answers into the cell's file, and the governance server reads your members from Ethereum.
+  - type: input
+    id: cell-name
+    attributes:
+      label: Cell name
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Account address
+      description: "The Safe or other account that signs for the cell, starting with 0x."
+    validations:
+      required: true
+  - type: dropdown
+    id: chain
+    attributes:
+      label: Chain
+      description: "The chain the account is on. The server reads Ethereum today."
+      options:
+        - "Ethereum"
+        - "Another chain (say which under Member details)"
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where your members are
+      description: "Where the list of the cell's members can be read. The server reads Safe owners today; anything else needs work on the server first."
+      options:
+        - "The owners of the Safe at that address"
+        - "The recipients of a Splits contract"
+        - "The wearers of a hat"
+        - "The holders of an ERC-721 badge"
+        - "The holders of an ERC-1155 badge"
+        - "Something else"
+    validations:
+      required: true
+  - type: input
+    id: source-details
+    attributes:
+      label: Member details
+      description: "Only if your members are not Safe owners: the split's address, a link to the hat in the Hats app, the badge's contract and token id, or a link to where the list is."
+  - type: input
+    id: member-cells
+    attributes:
+      label: Cells that are members
+      description: "Other cells that are members of this cell and don't sign for its Safe."
+  - type: input
+    id: repository
+    attributes:
+      label: Governance repository
+      description: "The cell's own governance repository on GitHub, as owner/name, if it has one."
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: "One or two sentences about the cell."
+  - type: input
+    id: website
+    attributes:
+      label: Website
+      description: "An https link."
+  - type: input
+    id: avatar
+    attributes:
+      label: Logo
+      description: "An https link to an image."
+  - type: dropdown
+    id: hosting
+    attributes:
+      label: Hosting
+      description: "Who hosts the cell's DAOIP-2 document, the file other tools read about the cell. If you are not sure, choose SuperBenefit."
+      options:
+        - "SuperBenefit hosts it for us"
+        - "We host our own daoURI"
+    validations:
+      required: true
+  - type: input
+    id: dao-uri
+    attributes:
+      label: Your daoURI
+      description: "Only if you host your own: the https link to it."
