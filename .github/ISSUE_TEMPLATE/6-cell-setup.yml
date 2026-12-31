@@ -63,6 +63,8 @@ body:
     attributes:
       label: Description
       description: "One or two sentences about the cell."
+    validations:
+      required: true
   - type: input
     id: website
     attributes:
