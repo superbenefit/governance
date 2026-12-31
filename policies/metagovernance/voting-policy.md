@@ -41,7 +41,7 @@ At present, Community Governance proposals can only change the DAO's metadata.
 
 Each governance body maintains its own governance processes encoded in smart contracts, and may change its own rules through those processes. When it does, this policy is updated to match.
 
-When decisions affect shared resources such as the ENS token, Top Hat administration, or community treasury, the relevant governance bodies coordinate to ensure appropriate stakeholder participation while respecting each body's established processes.
+When decisions affect shared resources such as the ENS token or community treasury, the relevant governance bodies coordinate to ensure appropriate stakeholder participation while respecting each body's established processes.
 
 ## Transparency
 

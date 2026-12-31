@@ -8,7 +8,7 @@ This repository holds SuperBenefit's governance documents: agreements, policies 
 |---|---|
 | `index.md` | Short overview of the documents; served by the API, but the site has its own home page |
 | `agreements/` | `community/` and `dao/` agreements (including the DAO operating agreement) |
-| `policies/` | `metagovernance/` (voting, proposal, amendment, dispute, General Circle, `state/`), `operations/`, `platforms/` (including `hats/`) |
+| `policies/` | `metagovernance/` (voting, proposal, amendment, dispute, General Circle, `state/`), `operations/`, `platforms/` |
 | `proposals/` | `templates/` (treasury, protocol, metagovernance) and a readme; the governance site is the record of decided proposals, so none are kept here |
 | `cells/` | One file per cell that has been set up, `cells/<slug>.md`; the governance server reads it and the cell's members |
 | `readme.md` in each folder | A short note for maintainers on that folder |

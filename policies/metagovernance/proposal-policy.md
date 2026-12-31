@@ -43,4 +43,4 @@ SuperBenefit follows the anticapture framework's four phases, creating accountab
 
 Each governance body maintains sovereignty over its own proposal processes while this policy provides common standards for content and lifecycle phases. When proposals affect shared resources or require coordination between bodies, the relevant governance bodies should communicate to ensure aligned decision-making.
 
-Metagovernance proposals that affect shared infrastructure such as the ENS token, Top Hat administration, or community treasury require particular attention to cross-body coordination. SuperBenefit uses optimistic approval for multi-body decisions, where proposals proceed unless actively challenged by affected governance bodies.
+Metagovernance proposals that affect shared infrastructure such as the ENS token or community treasury require particular attention to cross-body coordination. SuperBenefit uses optimistic approval for multi-body decisions, where proposals proceed unless actively challenged by affected governance bodies.
