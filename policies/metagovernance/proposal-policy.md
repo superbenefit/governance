@@ -1,6 +1,7 @@
 ---
 title: Proposal Policy
 description: How to write a proposal, and the four steps it goes through
+status: draft
 ---
 
 This policy sets common standards for SuperBenefit's proposals, whichever body decides them. Proposals are for major decisions, as the [Decision-Making Policy](decision-making-policy.md) describes.

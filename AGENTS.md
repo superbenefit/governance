@@ -23,6 +23,7 @@ The server publishes `index.md`, `agreements/**/*.md`, `policies/**/*.md`, `prop
 ## Rules
 
 - Every published file starts with a YAML front matter block that has `title` and, where it helps, `description`.
+- Every agreement and policy has a `status` in its front matter: `draft`, `in effect` or `not written yet`. The site shows it. Change it only when the document's standing changes. The Operating Agreement also has `filed`, the date it was filed.
 - Don't copy a value that a contract sets, such as a threshold, a list of members or voting power, into a document. Point to the contract or the governance site.
 - Don't change the wording of an agreement or policy unless the task asks for it. A person reviews every change before it merges.
 - `GOVERNANCE.md` is not code governance for this repository. It describes how SuperBenefit governs itself and must agree with the policies and with the bodies and settings the governance server reports.

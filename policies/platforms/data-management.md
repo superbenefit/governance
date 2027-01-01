@@ -1,6 +1,7 @@
 ---
 title: Data Management and Privacy Policy
 description: Framework for managing personal data and privacy within SuperBenefit
+status: draft
 ---
 
 This policy establishes the authority framework for managing personal data and protecting privacy within SuperBenefit's governance systems.

@@ -1,6 +1,7 @@
 ---
 title: Decision-Making Policy
 description: What counts as a major decision, who decides, and how voting power and delegation work
+status: draft
 ---
 
 ## Major decisions

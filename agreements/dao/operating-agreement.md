@@ -1,6 +1,8 @@
 ---
 title: Operating Agreement
 description: Operating Agreement establishing SuperBenefit DAO as a Marshall Islands DAO LLC
+status: in effect
+filed: "2025-09-17"
 ---
 
 **NOTICE OF RESTRICTIONS ON DUTIES AND TRANSFERS**

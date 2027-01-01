@@ -1,6 +1,7 @@
 ---
 title: General Circle Policy
 description: What the General Circle is for, its authority and its delegates
+status: draft
 ---
 
 ## What it is for
