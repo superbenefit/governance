@@ -9,7 +9,7 @@ company:
   - label: Registered in
     value: Republic of the Marshall Islands
   - label: Representative Agent
-    value: Contact not published yet
+    value: heenal.eth
 documents:
   - label: Operating Agreement
     path: agreements/dao/operating-agreement.md
