@@ -21,7 +21,7 @@ issue: 12
 - `members.source` is `safe`: the members are the owners of the Safe at `account`. `members.cells` can list the slugs of cells that are members but don't sign for the Safe.
 - `hosting` is `hosted`, or `self` with a `daoURI` for a cell that hosts its own DAOIP-2 document.
 - `repo` names the cell's own governance repository on GitHub, as `owner/name`. The server then reads that repository's documents and cell files too.
-- `website`, `avatar` and `issue` (the issue the file came from) are optional.
+- `website`, `avatar` and `issue` (the issue the file came from) are optional. `avatar` is the address of the cell's logo. Logos are kept in [governance-site](https://github.com/superbenefit/governance-site/tree/main/public/cell-logos).
 
 Anything after the front matter is a longer description of the cell. The full definition is the [JSON Schema](https://governance.superbenefit.org/api/v1/cells/schema.json) the server publishes.
 

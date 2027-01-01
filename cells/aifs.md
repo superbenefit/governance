@@ -6,5 +6,6 @@ members:
   source: safe
 repo: All-In-For-Sport/governance
 website: https://allinforsport.org
+avatar: https://governance.superbenefit.org/cell-logos/aifs.png
 hosting: hosted
 ---
