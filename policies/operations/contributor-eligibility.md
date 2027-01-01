@@ -1,6 +1,7 @@
 ---
 title: Contributor Eligibility Policy
 description: Who can be a contributor to SuperBenefit DAO, and when that ends
+status: draft
 ---
 
 Contributor is one of SuperBenefit's roles. Contributors take part in SuperBenefit DAO through a cell. They are not members of the DAO themselves, because its members are the cells.

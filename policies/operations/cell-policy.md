@@ -1,6 +1,7 @@
 ---
 title: Cell Policy
 description: Who can be a cell, how one joins and leaves, and what it takes on
+status: draft
 ---
 
 ## Cells

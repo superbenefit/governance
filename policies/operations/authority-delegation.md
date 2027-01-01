@@ -1,6 +1,7 @@
 ---
 title: Authority Delegation Policy
 description: What a role is, and how authority is given, used and taken back
+status: draft
 ---
 
 ## Giving authority

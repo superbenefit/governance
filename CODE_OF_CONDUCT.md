@@ -1,6 +1,7 @@
 ---
 title: SuperBenefit Code of Conduct
 description: Behavioral standards for all SuperBenefit participants
+status: not written yet
 ---
 
 [To be developed through community governance processes]

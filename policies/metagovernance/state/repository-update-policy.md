@@ -1,6 +1,7 @@
 ---
 title: Repository Update Policy
 description: How the agreements and policies in the governance repository are changed
+status: draft
 ---
 
 ## Changing what an agreement or policy says

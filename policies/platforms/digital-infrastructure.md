@@ -1,6 +1,7 @@
 ---
 title: Digital Infrastructure Policy
 description: Where the official record is, what it is read from, and who looks after it
+status: draft
 ---
 
 ## The daoURI

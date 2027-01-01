@@ -1,6 +1,7 @@
 ---
 title: Resource Allocation Policy
 description: How cells share SuperBenefit DAO's costs
+status: draft
 ---
 
 ## Cells' money

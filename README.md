@@ -9,7 +9,7 @@ The policies are being prepared for adoption in Revolution 3, the next version o
 ## What's here
 
 - [agreements/](agreements/index.md): the community agreements, which apply to everyone who takes part, and SuperBenefit DAO's agreements, including its [Operating Agreement](agreements/dao/operating-agreement.md).
-- [policies/](policies/index.md): how decisions are made, how cells and contributors take part, and how SuperBenefit's platforms are run.
+- [policies/](policies/index.md), each marked as a draft or in effect: how decisions are made, how cells and contributors take part, and how SuperBenefit's platforms are run.
 - [proposals/templates/](proposals/templates): the treasury, protocol and metagovernance proposal templates.
 - [cells/](cells): a file for each cell of SuperBenefit DAO that has been set up. The [Add a cell](https://github.com/superbenefit/governance/issues/new?template=6-cell-setup.yml) form is where a new one starts.
 - [GOVERNANCE.md](GOVERNANCE.md): SuperBenefit DAO's governance document. Under the DAOIP-2 standard, the DAO's daoURI document names it as the `governanceURI`.
