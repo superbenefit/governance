@@ -37,7 +37,6 @@ body:
       options:
         - "The owners of the Safe at that address"
         - "The recipients of a Splits contract"
-        - "The wearers of a hat"
         - "The holders of an ERC-721 badge"
         - "The holders of an ERC-1155 badge"
         - "Something else"
@@ -47,7 +46,7 @@ body:
     id: source-details
     attributes:
       label: Member details
-      description: "Only if your members are not Safe owners: the split's address, a link to the hat in the Hats app, the badge's contract and token id, or a link to where the list is."
+      description: "Only if your members are not Safe owners: the split's address, the badge's contract and token id, or a link to where the list is."
   - type: input
     id: member-cells
     attributes:
