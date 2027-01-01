@@ -1,10 +1,11 @@
 ---
 title: Operational Policies
-description: The policies on how SuperBenefit DAO delegates authority, recognizes contributors and handles resources
+description: The policies on cells, contributors, roles and shared costs
 ---
 
 These policies govern how work is organized in SuperBenefit DAO. They work within the [metagovernance policies](../metagovernance/index.md).
 
-- [Authority Delegation Policy](authority-delegation.md): how members delegate decisions to roles, and how those roles stay accountable.
-- [Contributor Eligibility Policy](contributor-eligibility.md): who can take part as a contributor through a cell, and when that status ends.
-- [Resource Allocation Policy](resource-allocation.md): cells manage their own finances; SuperBenefit DAO does not direct them.
+- [Cell Policy](cell-policy.md): who can be a cell, how one joins and leaves, and what it takes on.
+- [Contributor Eligibility Policy](contributor-eligibility.md): who is a contributor, and when that ends.
+- [Authority Delegation Policy](authority-delegation.md): what a role is, and how authority is given, used and taken back.
+- [Resource Allocation Policy](resource-allocation.md): how cells share SuperBenefit DAO's costs.

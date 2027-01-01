@@ -1,6 +1,6 @@
 # Cells
 
-This folder holds one file for each cell of SuperBenefit DAO that has been set up, `cells/<slug>.md`. The governance server reads each file on every push to `main`, reads the cell's members from Ethereum, and serves both at `/api/v1/cells/<slug>`. The governance site's [Cells page](https://governance.superbenefit.org/members/cells/) shows them. A cell that signs for Operational Governance but has no file is listed by the server, not on the Cells page.
+This folder holds one file for each cell of SuperBenefit DAO that has been set up, `cells/<slug>.md`. The governance server reads each file on every push to `main`, reads the cell's members from Ethereum, and serves both at `/api/v1/cells/<slug>`. The governance site's [Cells page](https://governance.superbenefit.org/members/cells/) shows them. A cell that is a member but has no file is listed by the server, not on the Cells page.
 
 A file starts with front matter:
 
@@ -25,6 +25,6 @@ issue: 12
 
 Anything after the front matter is a longer description of the cell. The full definition is the [JSON Schema](https://governance.superbenefit.org/api/v1/cells/schema.json) the server publishes.
 
-To add or change a cell, start from the [Add a cell](https://github.com/superbenefit/governance/issues/new?template=6-cell-setup.yml) form. The `cell-setup` skill in [governance-server](https://github.com/superbenefit/governance-server/tree/main/.agents/skills/cell-setup) turns an issue into a file and checks it: `npm run -s check-cell -- <file>`. A file that isn't valid leaves the other cells as they are, and its error shows on the server's [status](https://governance.superbenefit.org/api/v1/status).
+A team becomes a cell by proposal, as the [Cell Policy](../policies/operations/cell-policy.md) describes. To add or change a cell's file, start from the [Add a cell](https://github.com/superbenefit/governance/issues/new?template=6-cell-setup.yml) form. The `cell-setup` skill in [governance-server](https://github.com/superbenefit/governance-server/tree/main/.agents/skills/cell-setup) turns an issue into a file and checks it: `npm run -s check-cell -- <file>`. A file that isn't valid leaves the other cells as they are, and its error shows on the server's [status](https://governance.superbenefit.org/api/v1/status).
 
 This file is a note for people working in the repository. The governance server doesn't read it.
