@@ -10,7 +10,7 @@ Changes to agreements and policies need a governance decision before this pull r
 
 <!-- Tick one. -->
 
-- [ ] Proposal: adds a proposal, or changes documents for a proposal
+- [ ] Changes documents for a proposal
 - [ ] Policy update
 - [ ] Agreement update
 - [ ] Correction that doesn't change the meaning (typo, link, formatting)
@@ -20,7 +20,7 @@ Changes to agreements and policies need a governance decision before this pull r
 
 - Issue where this was discussed: #
 - Discord discussion, if any:
-- Decision that approves it (proposal link, or the body or role that approved it), or "not decided yet":
+- Decision that approves it (link), or "not decided yet":
 
 <!--
 SuperBenefit discusses governance in GitHub issues and on Discord: https://discord.gg/DMezXT7UAt

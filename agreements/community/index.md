@@ -3,7 +3,7 @@ title: Community Agreements
 description: The agreements that apply to everyone who takes part in SuperBenefit
 ---
 
-The community agreements apply to everyone who takes part in SuperBenefit: people in discussions and at events, contributors to SuperBenefit DAO, and members with formal roles. A role in SuperBenefit DAO adds commitments; it doesn't replace these ones.
+The community agreements apply to everyone who takes part in SuperBenefit: people in discussions and at events, contributors to SuperBenefit DAO, and people with formal roles. A role in SuperBenefit DAO adds commitments; it doesn't replace these ones.
 
 ## The agreements
 
@@ -13,8 +13,8 @@ Guidelines for a particular event can add to the community agreements but can't 
 
 ## When something goes wrong
 
-Disagreements are handled under the [Dispute Resolution Policy](../../policies/metagovernance/dispute-policy.md), which aims to repair relationships rather than to punish. A breach of the Code of Conduct confirmed by a metagovernance proposal can put a member in bad standing.
+Disagreements are handled under the [Dispute Resolution Policy](../../policies/metagovernance/dispute-policy.md), which aims to repair relationships rather than to punish.
 
 ## Changing these agreements
 
-The SuperBenefit Community changes the community agreements through community governance, by proposal.
+The community changes these agreements through Community Governance, as the draft [Decision-Making Policy](../../policies/metagovernance/decision-making-policy.md) says.
