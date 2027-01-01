@@ -24,7 +24,7 @@ The $SPRB token represents reputation and governance rights within the SuperBene
 
 Contributor status continues as long as all eligibility requirements are maintained and the individual remains associated with a Cell. Contributors are presumed to be in good standing unless placed in bad standing through formal governance action.
 
-Bad standing results exclusively from violations of the Code of Conduct as established in CODE_OF_CONDUCT.md. Such violations must be confirmed through an operational governance proposal that evaluates the alleged violation and determines appropriate response. Contributors in bad standing may face restrictions on participation rights as determined by the governance proposal that establishes their status.
+Bad standing results exclusively from violations of the [Code of Conduct](../../CODE_OF_CONDUCT.md). Such violations must be confirmed through an operational governance proposal that evaluates the alleged violation and determines appropriate response. Contributors in bad standing may face restrictions on participation rights as determined by the governance proposal that establishes their status.
 
 ## Contributor Status Cessation
 

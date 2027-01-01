@@ -24,6 +24,8 @@ The $SPRB token represents reputation and governance rights within SuperBenefit,
 
 $SPRB counts toward a vote only once it is delegated. Holders delegate to themselves to vote directly, or to another address they trust to vote for them. Delegation can be changed at any time, and a change applies to proposals created after it. Delegated votes are public on-chain.
 
+To delegate, open the [Members page in the Aragon app](https://app.aragon.org/dao/ethereum-mainnet/sb.dao.eth/members), select Community Governance and use the Delegation form.
+
 ## Community Governance Rules
 
 - **Creating a proposal:** the proposer needs at least 10,000 $SPRB of voting power.

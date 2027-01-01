@@ -1,6 +1,6 @@
 # Cells
 
-This folder holds one file for each cell of SuperBenefit DAO that has been set up, `cells/<slug>.md`. The governance server reads each file on every push to `main`, reads the cell's members from Ethereum, and serves both at `/api/v1/cells/<slug>`. The governance site's [Cells page](https://governance.superbenefit.org/members/cells/) shows them. A cell that signs for Operational Governance is listed there with or without a file.
+This folder holds one file for each cell of SuperBenefit DAO that has been set up, `cells/<slug>.md`. The governance server reads each file on every push to `main`, reads the cell's members from Ethereum, and serves both at `/api/v1/cells/<slug>`. The governance site's [Cells page](https://governance.superbenefit.org/members/cells/) shows them. A cell that signs for Operational Governance but has no file is listed by the server, not on the Cells page.
 
 A file starts with front matter:
 
