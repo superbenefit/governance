@@ -1,5 +1,5 @@
 # Platform policies
 
-This folder holds the policies on SuperBenefit's data, its digital infrastructure and official online venues, and changes to roles.
+This folder holds the policies on SuperBenefit's data, and on its digital infrastructure and online venues.
 
 This file is a note for people working in the repository. The governance site doesn't publish it; it shows [index.md](index.md) instead. To propose or make a change, follow [CONTRIBUTING.md](../../CONTRIBUTING.md).
