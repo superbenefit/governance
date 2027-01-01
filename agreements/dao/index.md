@@ -1,14 +1,14 @@
 ---
 title: DAO Agreements
-description: The agreements that govern SuperBenefit DAO and the people who work in it
+description: The agreements that govern SuperBenefit DAO, its cells and their contributors
 ---
 
-The DAO agreements apply to SuperBenefit DAO and to the contributors who take on roles in it. They add to the [community agreements](../community/index.md), which still apply.
+The DAO agreements apply to SuperBenefit DAO, its cells and their contributors. They add to the [community agreements](../community/index.md), which still apply.
 
 ## The agreements
 
-- [Operating Agreement](operating-agreement.md): establishes SuperBenefit DAO as a non-profit DAO LLC in the Marshall Islands. It holds only the legal and structural essentials; the details of how SuperBenefit DAO works are in its [policies](../../policies/index.md).
+- [Operating Agreement](operating-agreement.md): establishes SuperBenefit DAO as a non-profit DAO LLC in the Marshall Islands. This version was filed on September 17, 2025 and is in effect. Where it names the Voting or Amendment Policy, the draft [Decision-Making Policy](../../policies/metagovernance/decision-making-policy.md) takes their place. A new version of the agreement is being prepared for Revolution 3.
 
 ## Changing these agreements
 
-SuperBenefit DAO changes its agreements through operational governance, by proposal. Changes to the Operating Agreement are major changes under the [Amendment Policy](../../policies/metagovernance/amendment-policy.md) and need an on-chain vote.
+The draft [Decision-Making Policy](../../policies/metagovernance/decision-making-policy.md) says how these agreements are changed.

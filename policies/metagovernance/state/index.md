@@ -1,9 +1,6 @@
 ---
-title: Governance Record-Keeping Policies
-description: How SuperBenefit keeps its governance repository accurate and where decided proposals are recorded
+title: Governance Record-Keeping
+description: How the governance repository is kept up to date
 ---
 
-The governance repository is the official record of SuperBenefit's agreements and policies, and the [governance site](https://governance.superbenefit.org/proposals/) is the official record of decided proposals. These policies set out how both are kept accurate.
-
-- [Repository Update Policy](repository-update-policy.md): which changes to the repository need a governance decision and which maintainers can make directly.
-- [Proposal Records](proposal-archive-template.md): where decided proposals are recorded.
+- [Repository Update Policy](repository-update-policy.md): how the agreements and policies are changed, and which fixes can be made directly.

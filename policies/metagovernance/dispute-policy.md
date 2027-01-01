@@ -3,7 +3,7 @@ title: Dispute Resolution Policy
 description: Framework for resolving disputes within SuperBenefit through restoration-focused processes
 ---
 
-This policy establishes the framework for resolving disputes that arise within SuperBenefit, whether concerning governance decisions, member relationships, or resource allocation. Our approach emphasizes restoration and learning over punishment, recognizing that healthy conflict resolution strengthens collaborative capacity.
+This policy establishes the framework for resolving disputes that arise within SuperBenefit, whether concerning governance decisions, relationships between people or cells, or resource allocation. Our approach emphasizes restoration and learning over punishment, recognizing that healthy conflict resolution strengthens collaborative capacity.
 
 ## Philosophy
 
@@ -11,10 +11,20 @@ SuperBenefit's dispute resolution reflects our understanding that disagreement i
 
 ## Resolution Framework
 
-Disputes begin with informal resolution through direct communication, supported by community agreements. When informal processes prove insufficient, parties may request facilitation from General Circle role holders. General Circle roles coordinate appointment of mediators who help parties find mutually acceptable solutions without imposing outcomes.
+Disputes begin with informal resolution through direct communication, supported by community agreements. When informal processes prove insufficient, parties may ask the General Circle for help. It finds mediators who help them reach mutually acceptable solutions without imposing outcomes.
 
-Formal escalation occurs only when informal processes fail. Parties submit written requests to General Circle role holders, who coordinate convening resolution panels following principles established in our agreements. Resolution timelines target 30-60 days, balancing thoroughness with prompt resolution.
+### Raising a dispute
+
+If talking or mediation hasn't settled it, write to the General Circle in its chat, or privately to any of its delegates. Say what happened, who is involved and what would put it right.
+
+### Settling it
+
+The General Circle hears from everyone involved, decides, and tells them its decision and reasons in writing. It aims to do this within 30 to 60 days. A delegate who is part of the dispute doesn't take part in deciding it.
+
+### If the General Circle can't settle it
+
+If the dispute is with the General Circle itself, or too few delegates are free to decide, the cells that aren't part of it settle it together.
 
 ## Authority
 
-General Circle roles maintain authority over dispute resolution processes within boundaries established by governance processes. The appropriate governance body retains ultimate authority to modify this framework. All resolutions must align with SuperBenefit's agreements and multi-stakeholder governance structure.
+The General Circle looks after this process. What it decides has to fit SuperBenefit's agreements.
