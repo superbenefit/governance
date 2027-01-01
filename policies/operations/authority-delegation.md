@@ -1,20 +1,40 @@
 ---
 title: Authority Delegation Policy
-description: Framework for delegating decision-making authority within SuperBenefit DAO's distributed structure
+description: What a role is, and how authority is given, used and taken back
 ---
 
-This policy establishes how SuperBenefit DAO delegates authority to enable responsive decision-making while maintaining Member oversight. Our approach embodies subsidiarity – placing decisions with those closest to the impact and expertise.
+## Giving authority
 
-## Delegation Principles
+SuperBenefit places decisions with the people closest to the work. The General Circle, or the cells in consensus, can give a person, a team or a cell authority to act for SuperBenefit DAO. The decision that gives it says what it covers, what its limits are and when it ends. It can be changed or taken back at any time.
 
-SuperBenefit operates through distributed authority rather than centralized control. Members may delegate specific authorities to roles (such as General Circle roles, working group roles, or specialized functions) through governance decisions. All delegations remain revocable and subject to Member oversight, ensuring ultimate authority rests with the membership.
+## Answering for it
 
-Delegated authority operates within explicit boundaries defined at delegation time. Roles exercising delegated authority cannot exceed these boundaries. While roles may sub-delegate through onchain mechanisms, sub-delegation does not transfer accountability – the original role holder remains responsible for all actions taken under their delegated authority, including those of sub-delegates.
+Whoever holds the authority stays within its limits, answers for how it is used, and reports on it as the decision asks. Passing work on to someone else doesn't pass on the responsibility.
 
-## Accountability Framework
+## Work that hasn't been given to anyone
 
-Roles holding delegated authority maintain transparency through regular reporting to Members. The specific reporting requirements are established at delegation time, proportional to the authority's scope and impact. Accountability remains with the role regardless of any sub-delegation – roles cannot escape responsibilities by delegating to others. Entities that own roles (individually or cooperatively) are accountable for fulfilling role obligations. Members may modify or revoke delegations through standard governance processes.
+Operational authority that isn't delegated elsewhere stays with the General Circle.
 
-## Documentation
+## What a role is
 
-The governance repository documents the agreements and policies that establish governance frameworks, and the governance site records the decided proposals.
+A role is a set of responsibilities and permissions that a person, a team or a governing body holds in SuperBenefit, and answers for.
+
+## SuperBenefit's roles
+
+These are community member, contributor, cell and General Circle, and admin while the contracts are being set up. The agreements and policies say who can hold each one, what it can do, what it takes on and how it ends.
+
+## Cells' roles
+
+A cell can define roles of its own. It decides who holds them and how they work, and lists them in its cell state.
+
+## Starting and ending a role
+
+Each role starts and ends in its own way. Adding a cell or a General Circle delegate is a major decision. Each cell decides who its contributors are. Nobody has to take on a role, and anyone can give one up.
+
+## Changing a role
+
+One of SuperBenefit's roles changes when the agreement or policy behind it changes. A cell changes its own roles in its own way.
+
+## When a role isn't working
+
+Talk first to your team and the people you work with in the role. If that doesn't help, ask the General Circle for guidance.
