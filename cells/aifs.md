@@ -1,5 +1,5 @@
 ---
-title: All in for Sport
+title: All In For Sport
 description: A Coordi-nation for grassroots sports projects.
 account: eip155:1:0x8FA66238EB372E348AA4071aA8a52B7565384D75
 members:

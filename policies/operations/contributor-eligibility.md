@@ -1,44 +1,27 @@
 ---
 title: Contributor Eligibility Policy
-description: Eligibility requirements for individuals to participate as Contributors through SuperBenefit DAO Cells
+description: Who can be a contributor to SuperBenefit DAO, and when that ends
 ---
 
-This policy establishes the eligibility requirements for individuals to participate as Contributors in SuperBenefit DAO through Cell membership, as described in Article III.1.B of the Operating Agreement.
+Contributor is one of SuperBenefit's roles. Contributors take part in SuperBenefit DAO through a cell. They are not members of the DAO themselves, because its members are the cells.
 
-## Contributor Role
+## Who is a contributor
 
-Contributors are individuals who participate in the Company's activities through Cells. While Contributors do not hold direct Company membership, they exercise collective governance through their Cells as established in the Operating Agreement. This policy defines the requirements for individuals to be recognized as Contributors within the SuperBenefit DAO ecosystem.
+A person is a contributor when a cell has accepted them, as an owner of its wallet or as the holder of one of its roles. They also:
 
-## Eligibility Requirements
+- hold at least as much $SPRB as the Community Governance contract requires to make a proposal, which the [governance site](https://governance.superbenefit.org/community/) shows
+- accept the [Operating Agreement](../../agreements/dao/operating-agreement.md) and the [Community Agreements](../../agreements/community/index.md), which include the [Code of Conduct](../../CODE_OF_CONDUCT.md)
 
-To be recognized as a Contributor, individuals must:
-- Hold a minimum of 1,000 $SPRB tokens
-- Hold a community member role badge
-- Be accepted by a Cell as a Contributor
-- Accept the Operating Agreement and Community Agreements
-- Comply with the Code of Conduct
+A cell can ask for more from its own contributors, as long as it fits SuperBenefit DAO's agreements and policies.
 
-The $SPRB token represents reputation and governance rights within the SuperBenefit ecosystem, not ownership or economic interest. Token holdings and badge possession are verified through onchain mechanisms, while Cell acceptance follows each Cell's internal selection processes.
+## Good standing
 
-## Contributor Status
+Everyone is in good standing unless they have been voted into bad standing. The General Circle, or the cells in consensus, can do that when someone is confirmed to have broken the Code of Conduct. The decision says how it limits the person's part in SuperBenefit DAO.
 
-Contributor status continues as long as all eligibility requirements are maintained and the individual remains associated with a Cell. Contributors are presumed to be in good standing unless placed in bad standing through formal governance action.
+## When it ends
 
-Bad standing results exclusively from violations of the [Code of Conduct](../../CODE_OF_CONDUCT.md). Such violations must be confirmed through an operational governance proposal that evaluates the alleged violation and determines appropriate response. Contributors in bad standing may face restrictions on participation rights as determined by the governance proposal that establishes their status.
+Someone stops being a contributor when they leave their cell, when their cell ends their participation, when they hold less $SPRB than the requirement above, or when a decision of the General Circle or the cells in consensus removes them for cause.
 
-## Contributor Status Cessation
+## Taking part in decisions
 
-An individual's Contributor status ends when they:
-- Fall below the minimum $SPRB token requirement
-- Lose their community member role badge
-- Voluntarily renounce their contributor role badge
-- Are removed by their Cell through Cell-specific procedures
-- Are removed through formal governance processes for cause
-
-The automated nature of eligibility verification means that falling below token requirements or losing badge possession results in immediate loss of Contributor status without requiring governance action. Voluntary renunciation takes effect immediately upon renunciation. Removal by a Cell follows procedures established in the Cell Policy and individual Cell governance. Removal for cause requires explicit action through appropriate governance mechanisms.
-
-## Relationship to Cell Membership
-
-Contributors participate in SuperBenefit DAO governance exclusively through their Cell relationships. While Contributors do not possess direct voting rights in Company governance, Cells must ensure their contributor eligibility criteria provide Contributors with appropriate participation pathways in Cell decision-making processes. This enables Contributors to influence their Cell's positions on Company matters while maintaining the Company's Cell-based governance structure.
-
-Individual Cells may establish additional requirements or expectations for their Contributors beyond these minimum eligibility criteria, provided such requirements do not conflict with Company policies or agreements.
+Contributors don't vote in SuperBenefit DAO directly. They take part in their cell's decisions, including how it votes, and each cell makes sure that they can.

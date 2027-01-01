@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Use this form to add a cell or change how it is shown. The governance site's [Join page](https://governance.superbenefit.org/members/cells/join/) explains what happens next. A maintainer turns your answers into the cell's file, and the governance server reads your members from Ethereum.
+        Use this form to add a cell or change how it is shown. It sets up the cell's page. A team becomes a cell by proposal, as the [Cell Policy](https://github.com/superbenefit/governance/blob/main/policies/operations/cell-policy.md) describes. The governance site's [Join page](https://governance.superbenefit.org/members/cells/join/) explains what happens next. A maintainer turns your answers into the cell's file, and the governance server reads your members from Ethereum.
   - type: input
     id: cell-name
     attributes:
@@ -37,8 +37,6 @@ body:
       options:
         - "The owners of the Safe at that address"
         - "The recipients of a Splits contract"
-        - "The holders of an ERC-721 badge"
-        - "The holders of an ERC-1155 badge"
         - "Something else"
     validations:
       required: true
@@ -46,7 +44,7 @@ body:
     id: source-details
     attributes:
       label: Member details
-      description: "Only if your members are not Safe owners: the split's address, the badge's contract and token id, or a link to where the list is."
+      description: "Only if your members are not Safe owners: the split's address, or a link to where the list is."
   - type: input
     id: member-cells
     attributes:
